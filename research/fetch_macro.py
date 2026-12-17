@@ -7,7 +7,7 @@ import pandas as pd
 import requests
 import yfinance as yf
 
-T = {"NDX": "^NDX", "SPX": "^GSPC", "USDINR": "INR=X", "SILVER": "SI=F", "GOLDUSD": "GC=F"}
+T = {"NIFTY": "^NSEI", "INDIAVIX": "^INDIAVIX", "NDX": "^NDX", "SPX": "^GSPC", "USDINR": "INR=X", "SILVER": "SI=F", "GOLDUSD": "GC=F"}
 frames = []
 for k, t in T.items():
     d = yf.download(t, start="2003-01-01", progress=False, auto_adjust=False)
