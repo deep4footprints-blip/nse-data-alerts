@@ -1,0 +1,93 @@
+{
+ "built": "2026-12-17T09:45Z",
+ "offers": [
+  {
+   "sym": "VRLLOG",
+   "name": "VRL Logistics Limited",
+   "isin": "INE366I01010",
+   "rec": "2026-10-22",
+   "ex": "2026-10-22",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "ACGL",
+   "name": "Automobile Corporation of Goa Limited",
+   "isin": "INE451C01013",
+   "rec": "2026-10-28",
+   "ex": "2026-10-28",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "GENUSPOWER",
+   "name": "Genus Power Infrastructures Limited",
+   "isin": "INE955D01011",
+   "rec": "2026-10-30",
+   "ex": "2026-10-30",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "JYOTHYLAB",
+   "name": "Jyothy Labs Limited",
+   "isin": "INE668F01031",
+   "rec": "2026-11-11",
+   "ex": "2026-11-11",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "FDC",
+   "name": "FDC Limited",
+   "isin": "INE258B01022",
+   "rec": "2026-11-13",
+   "ex": "2026-11-13",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "GLOBAL",
+   "name": "Global Education Limited",
+   "isin": "INE291W01011",
+   "rec": "2026-11-18",
+   "ex": "2026-11-18",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "JMA",
+   "name": "Jullundur Motor Agency (Delhi) Limited",
+   "isin": "INE412C01015",
+   "rec": "2026-11-18",
+   "ex": "2026-11-18",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "MEDIASSIST",
+   "name": "Medi Assist Healthcare Services Limited",
+   "isin": "INE456Z01021",
+   "rec": "2026-11-20",
+   "ex": "2026-11-20",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "ZEEL",
+   "name": "Zee Entertainment Enterprises Limited",
+   "isin": "INE256A01028",
+   "rec": "2026-11-25",
+   "ex": "2026-11-25",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "SUKHJITS",
+   "name": "Sukhjit Starch & Chemicals Limited",
+   "isin": "INE450E01011",
+   "rec": "2026-12-08",
+   "ex": "2026-12-08",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "ALLDIGI",
+   "name": "Alldigi Tech Limited",
+   "isin": "INE835G01018",
+   "rec": "2026-12-10",
+   "ex": "2026-12-10",
+   "subject": "Buy Back"
+  }
+ ]
+}
