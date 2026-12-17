@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install yfinance pandas requests
-      - run: timeout 2000 python research/fetch_factor_idx.py
+      - run: python research/fetch_recent.py 2026-12-04 2026-12-17
       - name: Commit
         run: |
           git config user.name "nse-data-bot"
