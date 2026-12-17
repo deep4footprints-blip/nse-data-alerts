@@ -6,14 +6,14 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install yfinance pandas requests
-      - run: timeout 1500 python research/fetch_factor.py
+      - run: timeout 2000 python research/fetch_factor_idx.py
       - name: Commit
         run: |
           git config user.name "nse-data-bot"
