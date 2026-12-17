@@ -1,0 +1,2556 @@
+date,index,close
+2018-12-31,Nifty 50,10862.55
+2018-12-31,Nifty 500,9170.0
+2018-12-31,Nifty50 Dividend Points,113.6
+2018-12-31,Nifty Dividend Opportunities 50,2589.1
+2018-12-31,Nifty Low Volatility 50,10049.5
+2018-12-31,Nifty Alpha 50,12191.25
+2018-12-31,Nifty50 Value 20,5136.75
+2018-12-31,NIFTY100 Quality 30,2622.05
+2018-12-31,Nifty Smallcap 250,5295.48
+2018-12-31,Nifty Midcap 150,6339.3
+2018-12-31,Nifty 50 Futures Index,3858.01
+2018-12-31,Nifty 50 Futures TR Index,10857.61
+2018-12-31,Nifty 50 Arbitrage,1762.77
+2018-12-31,Nifty100 Low Volatility 30,8604.7
+2018-12-31,NIFTY Alpha Low-Volatility 30,11600.4
+2018-12-31,NIFTY Quality Low-Volatility 30,8366.84
+2018-12-31,NIFTY Alpha Quality Low-Volatility 30,9422.57
+2018-12-31,NIFTY Alpha Quality Value Low-Volatility 30,7131.23
+2018-12-31,NIFTY200 Quality 30,9482.63
+2018-12-31,NIFTY500 Value 50,4358.52
+2019-01-31,Nifty 50,10830.95
+2019-01-31,Nifty 500,9003.85
+2019-01-31,Nifty50 Dividend Points,118.74
+2019-01-31,Nifty Dividend Opportunities 50,2553.6
+2019-01-31,Nifty Low Volatility 50,9750.17
+2019-01-31,Nifty Alpha 50,11781.55
+2019-01-31,Nifty50 Value 20,5274.7
+2019-01-31,NIFTY100 Quality 30,2571.85
+2019-01-31,Nifty Smallcap 250,5021.6
+2019-01-31,Nifty Midcap 150,6044.65
+2019-01-31,Nifty 50 Futures Index,3825.86
+2019-01-31,Nifty 50 Futures TR Index,10831.66
+2019-01-31,Nifty 50 Arbitrage,1772.2
+2019-01-31,Nifty100 Low Volatility 30,8456.85
+2019-01-31,NIFTY Alpha Low-Volatility 30,11425.73
+2019-01-31,NIFTY Quality Low-Volatility 30,8145.91
+2019-01-31,NIFTY Alpha Quality Low-Volatility 30,9283.01
+2019-01-31,NIFTY Alpha Quality Value Low-Volatility 30,7072.15
+2019-01-31,NIFTY200 Quality 30,9328.2
+2019-01-31,NIFTY500 Value 50,4129.44
+2019-02-28,Nifty 50,10792.5
+2019-02-28,Nifty 500,8955.95
+2019-02-28,Nifty50 Dividend Points,133.53
+2019-02-28,Nifty Dividend Opportunities 50,2554.05
+2019-02-28,Nifty Low Volatility 50,9720.74
+2019-02-28,Nifty Alpha 50,11655.2
+2019-02-28,Nifty50 Value 20,5317.15
+2019-02-28,NIFTY100 Quality 30,2602.95
+2019-02-28,Nifty Smallcap 250,4907.55
+2019-02-28,Nifty Midcap 150,5993.0
+2019-02-28,Nifty 50 Futures Index,3809.51
+2019-02-28,Nifty 50 Futures TR Index,10842.55
+2019-02-28,Nifty 50 Arbitrage,1779.27
+2019-02-28,Nifty100 Low Volatility 30,8462.75
+2019-02-28,NIFTY Alpha Low-Volatility 30,11226.62
+2019-02-28,NIFTY Quality Low-Volatility 30,8142.65
+2019-02-28,NIFTY Alpha Quality Low-Volatility 30,9313.46
+2019-02-28,NIFTY Alpha Quality Value Low-Volatility 30,7093.77
+2019-02-28,NIFTY200 Quality 30,9479.15
+2019-02-28,NIFTY500 Value 50,4036.59
+2019-03-29,Nifty 50,11623.9
+2019-03-29,Nifty 500,9663.7
+2019-03-29,Nifty50 Dividend Points,0.0
+2019-03-29,Nifty Dividend Opportunities 50,2701.25
+2019-03-29,Nifty Low Volatility 50,10236.82
+2019-03-29,Nifty Alpha 50,12187.9
+2019-03-29,Nifty50 Value 20,5555.3
+2019-03-29,NIFTY100 Quality 30,2742.5
+2019-03-29,Nifty Smallcap 250,5438.8
+2019-03-29,Nifty Midcap 150,6503.95
+2019-03-29,Nifty 50 Futures Index,4070.58
+2019-03-29,Nifty 50 Futures TR Index,11651.56
+2019-03-29,Nifty 50 Arbitrage,1793.95
+2019-03-29,Nifty100 Low Volatility 30,8789.3
+2019-03-29,NIFTY Alpha Low-Volatility 30,11719.25
+2019-03-29,NIFTY Quality Low-Volatility 30,8343.89
+2019-03-29,NIFTY Alpha Quality Low-Volatility 30,9561.33
+2019-03-29,NIFTY Alpha Quality Value Low-Volatility 30,7310.94
+2019-03-29,NIFTY200 Quality 30,9684.7
+2019-03-29,NIFTY500 Value 50,4561.25
+2019-04-30,Nifty 50,11748.15
+2019-04-30,Nifty 500,9664.3
+2019-04-30,Nifty50 Dividend Points,0.0
+2019-04-30,Nifty Dividend Opportunities 50,2708.5
+2019-04-30,Nifty Low Volatility 50,10274.01
+2019-04-30,Nifty Alpha 50,12250.9
+2019-04-30,Nifty50 Value 20,5694.15
+2019-04-30,NIFTY100 Quality 30,2699.25
+2019-04-30,Nifty Smallcap 250,5328.25
+2019-04-30,Nifty Midcap 150,6292.4
+2019-04-30,Nifty 50 Futures Index,4081.39
+2019-04-30,Nifty 50 Futures TR Index,11752.91
+2019-04-30,Nifty 50 Arbitrage,1807.41
+2019-04-30,Nifty100 Low Volatility 30,8920.7
+2019-04-30,NIFTY Alpha Low-Volatility 30,11768.08
+2019-04-30,NIFTY Quality Low-Volatility 30,8386.44
+2019-04-30,NIFTY Alpha Quality Low-Volatility 30,9651.85
+2019-04-30,NIFTY Alpha Quality Value Low-Volatility 30,7428.22
+2019-04-30,NIFTY200 Quality 30,9830.3
+2019-04-30,NIFTY500 Value 50,4522.62
+2019-05-31,Nifty 50,11922.8
+2019-05-31,Nifty 500,9805.05
+2019-05-31,Nifty50 Dividend Points,15.64
+2019-05-31,Nifty Dividend Opportunities 50,2701.75
+2019-05-31,Nifty Low Volatility 50,10431.04
+2019-05-31,Nifty Alpha 50,12315.5
+2019-05-31,Nifty50 Value 20,5552.45
+2019-05-31,NIFTY100 Quality 30,2710.95
+2019-05-31,Nifty 50 Futures TR Index,11906.98
+2019-05-31,Nifty 50 Arbitrage,1820.08
+2019-05-31,Nifty100 Low Volatility 30,8929.8
+2019-05-31,NIFTY Alpha Low-Volatility 30,11898.15
+2019-05-31,NIFTY Quality Low-Volatility 30,8308.83
+2019-05-31,NIFTY Alpha Quality Low-Volatility 30,9432.46
+2019-05-31,NIFTY Alpha Quality Value Low-Volatility 30,7335.45
+2019-05-31,NIFTY200 Quality 30,9664.55
+2019-05-31,Nifty 50 Futures Index,4111.36
+2019-05-31,Nifty Midcap 150,6442.2
+2019-05-31,NIFTY500 Value 50,4442.97
+2019-05-31,Nifty Smallcap 250,5412.9
+2019-06-28,Nifty 50,11788.85
+2019-06-28,Nifty 500,9657.95
+2019-06-28,Nifty50 Dividend Points,42.32
+2019-06-28,Nifty Dividend Opportunities 50,2668.85
+2019-06-28,Nifty Low Volatility 50,10264.32
+2019-06-28,Nifty Alpha 50,12373.9
+2019-06-28,Nifty50 Value 20,5459.1
+2019-06-28,NIFTY100 Quality 30,2660.3
+2019-06-28,Nifty 50 Futures TR Index,11841.82
+2019-06-28,Nifty 50 Arbitrage,1826.21
+2019-06-28,Nifty100 Low Volatility 30,8742.55
+2019-06-28,NIFTY Alpha Low-Volatility 30,11782.03
+2019-06-28,NIFTY Quality Low-Volatility 30,8093.88
+2019-06-28,NIFTY Alpha Quality Low-Volatility 30,9215.98
+2019-06-28,NIFTY Alpha Quality Value Low-Volatility 30,7160.09
+2019-06-28,NIFTY200 Quality 30,9496.25
+2019-06-28,NIFTY500 Value 50,4336.29
+2019-06-28,Nifty 50 Futures Index,4068.95
+2019-06-28,NIFTY100 Alpha 30,7220.98
+2019-06-28,Nifty Smallcap 250,5138.55
+2019-06-28,Nifty Midcap 150,6346.55
+2019-07-31,Nifty 50,11118.0
+2019-07-31,Nifty 500,9044.95
+2019-07-31,Nifty50 Dividend Points,72.41
+2019-07-31,Nifty Dividend Opportunities 50,2512.65
+2019-07-31,Nifty Low Volatility 50,9710.84
+2019-07-31,Nifty Alpha 50,11855.55
+2019-07-31,Nifty50 Value 20,5177.35
+2019-07-31,NIFTY100 Quality 30,2509.25
+2019-07-31,Nifty 50 Futures TR Index,11152.83
+2019-07-31,Nifty 50 Arbitrage,1841.38
+2019-07-31,Nifty100 Low Volatility 30,8420.35
+2019-07-31,NIFTY Alpha Low-Volatility 30,11268.78
+2019-07-31,NIFTY Quality Low-Volatility 30,7772.76
+2019-07-31,NIFTY Alpha Quality Low-Volatility 30,8788.02
+2019-07-31,NIFTY Alpha Quality Value Low-Volatility 30,6857.69
+2019-07-31,NIFTY200 Quality 30,9013.85
+2019-07-31,NIFTY500 Value 50,3773.18
+2019-07-31,Nifty 50 Futures Index,3810.65
+2019-07-31,NIFTY100 Alpha 30,6821.32
+2019-07-31,Nifty Smallcap 250,4581.6
+2019-07-31,Nifty Midcap 150,5772.9
+2019-08-30,Nifty 50,11023.25
+2019-08-30,Nifty 500,8977.55
+2019-08-30,Nifty50 Dividend Points,96.23
+2019-08-30,Nifty Dividend Opportunities 50,2488.3
+2019-08-30,Nifty Low Volatility 50,9769.24
+2019-08-30,Nifty Alpha 50,11809.1
+2019-08-30,Nifty50 Value 20,5229.95
+2019-08-30,NIFTY100 Quality 30,2581.8
+2019-08-30,Nifty 50 Futures TR Index,11090.23
+2019-08-30,Nifty 50 Arbitrage,1850.22
+2019-08-30,Nifty100 Low Volatility 30,8518.65
+2019-08-30,NIFTY Alpha Low-Volatility 30,11381.14
+2019-08-30,NIFTY Quality Low-Volatility 30,8033.69
+2019-08-30,NIFTY Alpha Quality Low-Volatility 30,9149.96
+2019-08-30,NIFTY Alpha Quality Value Low-Volatility 30,7049.72
+2019-08-30,NIFTY200 Quality 30,9322.4
+2019-08-30,NIFTY500 Value 50,3460.25
+2019-08-30,Nifty 50 Futures Index,3770.9
+2019-08-30,NIFTY100 Alpha 30,6871.14
+2019-08-30,Nifty Smallcap 250,4479.0
+2019-08-30,Nifty Midcap 150,5712.7
+2019-09-30,Nifty 50,11474.45
+2019-09-30,Nifty 500,9340.9
+2019-09-30,Nifty50 Dividend Points,96.23
+2019-09-30,Nifty Dividend Opportunities 50,2564.9
+2019-09-30,Nifty Low Volatility 50,10209.42
+2019-09-30,Nifty Alpha 50,12401.8
+2019-09-30,Nifty50 Value 20,5346.55
+2019-09-30,NIFTY100 Quality 30,2711.6
+2019-09-30,Nifty 50 Futures TR Index,11575.53
+2019-09-30,Nifty 50 Arbitrage,1856.77
+2019-09-30,Nifty100 Low Volatility 30,8825.65
+2019-09-30,NIFTY Alpha Low-Volatility 30,11875.91
+2019-09-30,NIFTY Quality Low-Volatility 30,8370.26
+2019-09-30,NIFTY Alpha Quality Low-Volatility 30,9536.2
+2019-09-30,NIFTY Alpha Quality Value Low-Volatility 30,7290.72
+2019-09-30,NIFTY200 Quality 30,9739.35
+2019-09-30,NIFTY500 Value 50,3469.49
+2019-09-30,Nifty 50 Futures Index,3916.36
+2019-09-30,NIFTY100 Alpha 30,7244.35
+2019-09-30,Nifty Smallcap 250,4677.4
+2019-09-30,Nifty Midcap 150,5912.2
+2019-10-31,Nifty 50,11877.45
+2019-10-31,Nifty 500,9689.65
+2019-10-31,Nifty50 Dividend Points,117.35
+2019-10-31,Nifty Dividend Opportunities 50,2627.95
+2019-10-31,Nifty Low Volatility 50,10706.38
+2019-10-31,Nifty Alpha 50,12777.25
+2019-10-31,Nifty50 Value 20,5557.9
+2019-10-31,NIFTY100 Quality 30,2783.5
+2019-10-31,Nifty 50 Futures TR Index,11970.68
+2019-10-31,Nifty 50 Arbitrage,1867.98
+2019-10-31,Nifty100 Low Volatility 30,9125.2
+2019-10-31,NIFTY Alpha Low-Volatility 30,12163.61
+2019-10-31,NIFTY Quality Low-Volatility 30,8724.96
+2019-10-31,NIFTY Alpha Quality Low-Volatility 30,9916.4
+2019-10-31,NIFTY Alpha Quality Value Low-Volatility 30,7497.8
+2019-10-31,NIFTY200 Quality 30,10170.65
+2019-10-31,NIFTY500 Value 50,3684.5
+2019-10-31,Nifty 50 Futures Index,4030.59
+2019-10-31,NIFTY100 Alpha 30,7433.05
+2019-10-31,Nifty Smallcap 250,4789.75
+2019-10-31,Nifty Midcap 150,6201.65
+2019-11-29,Nifty 50,12056.05
+2019-11-29,Nifty 500,9813.65
+2019-11-29,Nifty50 Dividend Points,117.35
+2019-11-29,Nifty Dividend Opportunities 50,2540.0
+2019-11-29,Nifty Low Volatility 50,10553.63
+2019-11-29,Nifty Alpha 50,12771.4
+2019-11-29,Nifty50 Value 20,5431.2
+2019-11-29,NIFTY100 Quality 30,2712.4
+2019-11-29,Nifty 50 Futures TR Index,12168.78
+2019-11-29,Nifty 50 Arbitrage,1873.35
+2019-11-29,Nifty100 Low Volatility 30,8884.9
+2019-11-29,NIFTY Alpha Low-Volatility 30,11968.94
+2019-11-29,NIFTY Quality Low-Volatility 30,8463.1
+2019-11-29,NIFTY Alpha Quality Low-Volatility 30,9565.9
+2019-11-29,NIFTY Alpha Quality Value Low-Volatility 30,7252.89
+2019-11-29,NIFTY200 Quality 30,9779.65
+2019-11-29,NIFTY500 Value 50,3655.73
+2019-11-29,Nifty 50 Futures Index,4079.22
+2019-11-29,NIFTY100 Alpha 30,7314.22
+2019-11-29,Nifty Smallcap 250,4831.05
+2019-11-29,Nifty Midcap 150,6321.65
+2019-12-31,Nifty 50,12168.45
+2019-12-31,Nifty 500,9872.55
+2019-12-31,Nifty50 Dividend Points,118.39
+2019-12-31,Nifty Dividend Opportunities 50,2537.1
+2019-12-31,Nifty Low Volatility 50,10558.46
+2019-12-31,Nifty Alpha 50,13071.95
+2019-12-31,Nifty50 Value 20,5455.95
+2019-12-31,NIFTY100 Quality 30,2730.05
+2019-12-31,Nifty 50 Futures TR Index,12315.79
+2019-12-31,Nifty 50 Arbitrage,1879.78
+2019-12-31,Nifty100 Low Volatility 30,8910.85
+2019-12-31,NIFTY Alpha Low-Volatility 30,12052.86
+2019-12-31,NIFTY Quality Low-Volatility 30,8503.72
+2019-12-31,NIFTY Alpha Quality Low-Volatility 30,9649.25
+2019-12-31,NIFTY Alpha Quality Value Low-Volatility 30,7290.46
+2019-12-31,NIFTY200 Quality 30,9853.35
+2019-12-31,NIFTY500 Value 50,3678.14
+2019-12-31,Nifty 50 Futures Index,4108.48
+2019-12-31,NIFTY100 Alpha 30,7478.56
+2019-12-31,Nifty Smallcap 250,4857.4
+2019-12-31,Nifty Midcap 150,6321.6
+2020-01-31,Nifty 50,11962.1
+2020-01-31,Nifty 500,9861.45
+2020-01-31,Nifty50 Dividend Points,120.55
+2020-01-31,Nifty Dividend Opportunities 50,2501.15
+2020-01-31,Nifty Low Volatility 50,10864.68
+2020-01-31,Nifty Alpha 50,13893.5
+2020-01-31,Nifty50 Value 20,5371.0
+2020-01-31,NIFTY100 Quality 30,2708.15
+2020-01-31,Nifty 50 Futures TR Index,12085.14
+2020-01-31,Nifty 50 Arbitrage,1889.59
+2020-01-31,Nifty100 Low Volatility 30,8896.55
+2020-01-31,NIFTY Alpha Low-Volatility 30,12150.11
+2020-01-31,NIFTY Quality Low-Volatility 30,8534.29
+2020-01-31,NIFTY Alpha Quality Low-Volatility 30,9746.5
+2020-01-31,NIFTY Alpha Quality Value Low-Volatility 30,7310.07
+2020-01-31,NIFTY200 Quality 30,9904.45
+2020-01-31,NIFTY500 Value 50,3528.42
+2020-01-31,NIFTY100 Alpha 30,7607.59
+2020-01-31,Nifty 50 Futures Index,4012.68
+2020-01-31,Nifty Midcap 150,6661.75
+2020-01-31,Nifty Smallcap 250,5200.75
+2020-02-28,Nifty 50,11201.75
+2020-02-28,Nifty 500,9236.05
+2020-02-28,Nifty50 Dividend Points,123.38
+2020-02-28,Nifty Dividend Opportunities 50,2319.35
+2020-02-28,Nifty Low Volatility 50,10373.39
+2020-02-28,Nifty Alpha 50,13339.4
+2020-02-28,Nifty50 Value 20,5071.4
+2020-02-28,NIFTY100 Quality 30,2569.1
+2020-02-28,Nifty 50 Futures TR Index,11276.51
+2020-02-28,Nifty 50 Arbitrage,1900.94
+2020-02-28,Nifty100 Low Volatility 30,8328.2
+2020-02-28,NIFTY Alpha Low-Volatility 30,11718.56
+2020-02-28,NIFTY Quality Low-Volatility 30,8064.21
+2020-02-28,NIFTY Alpha Quality Low-Volatility 30,9442.24
+2020-02-28,NIFTY Alpha Quality Value Low-Volatility 30,6972.69
+2020-02-28,NIFTY200 Quality 30,9355.7
+2020-02-28,NIFTY500 Value 50,3091.82
+2020-02-28,NIFTY100 Alpha 30,7468.09
+2020-02-28,Nifty 50 Futures Index,3728.33
+2020-02-28,Nifty Midcap 150,6276.0
+2020-02-28,Nifty Smallcap 250,4831.05
+2020-03-31,Nifty 50,8597.75
+2020-03-31,Nifty 500,6996.75
+2020-03-31,Nifty50 Dividend Points,0.0
+2020-03-31,Nifty Dividend Opportunities 50,1941.25
+2020-03-31,Nifty Low Volatility 50,8703.58
+2020-03-31,Nifty Alpha 50,10067.55
+2020-03-31,Nifty50 Value 20,4402.5
+2020-03-31,NIFTY100 Quality 30,2107.05
+2020-03-31,Nifty 50 Futures TR Index,8734.6
+2020-03-31,Nifty 50 Arbitrage,1903.2
+2020-03-31,Nifty100 Low Volatility 30,7081.55
+2020-03-31,NIFTY Alpha Low-Volatility 30,9706.52
+2020-03-31,NIFTY Quality Low-Volatility 30,6996.31
+2020-03-31,NIFTY Alpha Quality Low-Volatility 30,8027.55
+2020-03-31,NIFTY Alpha Quality Value Low-Volatility 30,6042.81
+2020-03-31,NIFTY200 Quality 30,8042.1
+2020-03-31,NIFTY500 Value 50,2299.01
+2020-03-31,NIFTY100 Alpha 30,6172.34
+2020-03-31,Nifty 50 Futures Index,2873.0
+2020-03-31,Nifty Midcap 150,4493.25
+2020-03-31,Nifty Smallcap 250,3201.6
+2020-04-30,Nifty 50,9859.9
+2020-04-30,Nifty 500,8012.9
+2020-04-30,Nifty50 Dividend Points,0.99
+2020-04-30,Nifty Dividend Opportunities 50,2145.25
+2020-04-30,Nifty Low Volatility 50,9842.15
+2020-04-30,Nifty Alpha 50,11722.2
+2020-04-30,Nifty50 Value 20,4803.55
+2020-04-30,NIFTY100 Quality 30,2350.15
+2020-04-30,Nifty 50 Futures TR Index,9996.42
+2020-04-30,Nifty 50 Arbitrage,1908.99
+2020-04-30,Nifty100 Low Volatility 30,7974.55
+2020-04-30,NIFTY Alpha Low-Volatility 30,10714.41
+2020-04-30,NIFTY Quality Low-Volatility 30,7714.45
+2020-04-30,NIFTY Alpha Quality Low-Volatility 30,8909.53
+2020-04-30,NIFTY Alpha Quality Value Low-Volatility 30,6761.61
+2020-04-30,NIFTY200 Quality 30,8981.1
+2020-04-30,NIFTY500 Value 50,2652.01
+2020-04-30,NIFTY100 Alpha 30,7041.43
+2020-04-30,Nifty 50 Futures Index,3274.25
+2020-04-30,Nifty Midcap 150,5149.6
+2020-04-30,Nifty Smallcap 250,3615.75
+2020-05-29,Nifty 50,9580.3
+2020-05-29,Nifty 500,7822.4
+2020-05-29,Nifty50 Dividend Points,10.19
+2020-05-29,Nifty Dividend Opportunities 50,2132.0
+2020-05-29,Nifty Low Volatility 50,9843.09
+2020-05-29,Nifty Alpha 50,11679.35
+2020-05-29,Nifty50 Value 20,4803.05
+2020-05-29,NIFTY100 Quality 30,2335.8
+2020-05-29,Nifty 50 Futures TR Index,9712.71
+2020-05-29,Nifty 50 Arbitrage,1911.74
+2020-05-29,Nifty100 Low Volatility 30,8047.95
+2020-05-29,NIFTY Alpha Low-Volatility 30,10506.42
+2020-05-29,NIFTY Quality Low-Volatility 30,7710.0
+2020-05-29,NIFTY Alpha Quality Low-Volatility 30,8745.32
+2020-05-29,NIFTY Alpha Quality Value Low-Volatility 30,6760.21
+2020-05-29,NIFTY200 Quality 30,8987.25
+2020-05-29,NIFTY500 Value 50,2616.37
+2020-05-29,NIFTY100 Alpha 30,6924.69
+2020-05-29,Nifty 50 Futures Index,3169.13
+2020-05-29,Nifty Midcap 150,5053.7
+2020-05-29,Nifty Smallcap 250,3538.75
+2020-06-30,Nifty 50,10302.1
+2020-06-30,Nifty 500,8474.8
+2020-06-30,Nifty50 Dividend Points,14.63
+2020-06-30,Nifty Dividend Opportunities 50,2253.45
+2020-06-30,Nifty Low Volatility 50,10255.97
+2020-06-30,Nifty Alpha 50,13701.05
+2020-06-30,Nifty50 Value 20,4987.35
+2020-06-30,NIFTY100 Quality 30,2460.25
+2020-06-30,Nifty 50 Futures TR Index,10540.8
+2020-06-30,Nifty 50 Arbitrage,1905.47
+2020-06-30,Nifty100 Low Volatility 30,8340.95
+2020-06-30,NIFTY Alpha Low-Volatility 30,10970.14
+2020-06-30,NIFTY Quality Low-Volatility 30,7915.67
+2020-06-30,NIFTY Alpha Quality Low-Volatility 30,9126.82
+2020-06-30,NIFTY Alpha Quality Value Low-Volatility 30,6961.87
+2020-06-30,NIFTY200 Quality 30,9253.45
+2020-06-30,NIFTY500 Value 50,2912.74
+2020-06-30,NIFTY100 Alpha 30,7214.14
+2020-06-30,Nifty 50 Futures Index,3426.26
+2020-06-30,Nifty Midcap 150,5626.2
+2020-06-30,Nifty Smallcap 250,4067.25
+2020-07-31,Nifty 50,11073.45
+2020-07-31,Nifty 500,9035.75
+2020-07-31,Nifty50 Dividend Points,35.72
+2020-07-31,Nifty Dividend Opportunities 50,2398.4
+2020-07-31,Nifty Low Volatility 50,10857.87
+2020-07-31,Nifty Alpha 50,14805.65
+2020-07-31,Nifty50 Value 20,5505.85
+2020-07-31,NIFTY100 Quality 30,2635.7
+2020-07-31,Nifty 50 Futures TR Index,11464.06
+2020-07-31,Nifty 50 Arbitrage,1898.99
+2020-07-31,Nifty100 Low Volatility 30,8980.8
+2020-07-31,NIFTY Alpha Low-Volatility 30,11551.69
+2020-07-31,NIFTY Quality Low-Volatility 30,8436.78
+2020-07-31,NIFTY Alpha Quality Low-Volatility 30,9745.68
+2020-07-31,NIFTY Alpha Quality Value Low-Volatility 30,7407.07
+2020-07-31,NIFTY200 Quality 30,9905.2
+2020-07-31,NIFTY500 Value 50,2967.28
+2020-07-31,NIFTY100 Alpha 30,7676.11
+2020-07-31,Nifty 50 Futures Index,3712.98
+2020-07-31,Nifty Midcap 150,5866.7
+2020-07-31,Nifty Smallcap 250,4320.4
+2020-08-31,Nifty 50,11387.5
+2020-08-31,Nifty 500,9372.05
+2020-08-31,Nifty50 Dividend Points,50.43
+2020-08-31,Nifty Dividend Opportunities 50,2426.25
+2020-08-31,Nifty Low Volatility 50,10990.09
+2020-08-31,Nifty Alpha 50,15442.25
+2020-08-31,Nifty50 Value 20,5537.2
+2020-08-31,NIFTY100 Quality 30,2669.75
+2020-08-31,Nifty 50 Arbitrage,1905.7
+2020-08-31,Nifty100 Low Volatility 30,8989.05
+2020-08-31,NIFTY Alpha Low-Volatility 30,11523.55
+2020-08-31,NIFTY Quality Low-Volatility 30,8498.53
+2020-08-31,NIFTY Alpha Quality Low-Volatility 30,9748.49
+2020-08-31,NIFTY Alpha Quality Value Low-Volatility 30,7493.26
+2020-08-31,NIFTY200 Quality 30,10072.65
+2020-08-31,NIFTY Midcap150 Quality 50,10882.46
+2020-08-31,Nifty200 Momentum 30,11659.47
+2020-08-31,NIFTY500 Value 50,3235.02
+2020-08-31,NIFTY100 Alpha 30,7604.61
+2020-08-31,Nifty 50 Futures Index,3810.57
+2020-08-31,Nifty Midcap 150,6362.05
+2020-08-31,Nifty Smallcap 250,4833.8
+2020-08-31,Nifty 50 Futures TR Index,11805.69
+2020-09-30,Nifty 50,11247.55
+2020-09-30,Nifty 500,9341.75
+2020-09-30,Nifty50 Dividend Points,53.78
+2020-09-30,Nifty Dividend Opportunities 50,2368.35
+2020-09-30,Nifty Low Volatility 50,11278.19
+2020-09-30,Nifty Alpha 50,16926.65
+2020-09-30,Nifty50 Value 20,5576.5
+2020-09-30,NIFTY100 Quality 30,2725.8
+2020-09-30,Nifty Midcap 150,6481.45
+2020-09-30,Nifty100 Low Volatility 30,9234.75
+2020-09-30,NIFTY Alpha Quality Low-Volatility 30,10149.56
+2020-09-30,NIFTY100 Alpha 30,7850.53
+2020-09-30,NIFTY500 Value 50,2979.26
+2020-09-30,NIFTY200 Quality 30,10392.6
+2020-09-30,NIFTY Alpha Quality Value Low-Volatility 30,7661.87
+2020-09-30,NIFTY Quality Low-Volatility 30,8805.77
+2020-09-30,NIFTY Alpha Low-Volatility 30,12023.6
+2020-09-30,Nifty Smallcap 250,5000.7
+2020-09-30,Nifty200 Momentum 30,12090.36
+2020-09-30,NIFTY Midcap150 Quality 50,11237.61
+2020-09-30,Nifty 50 Arbitrage,1911.89
+2020-09-30,Nifty 50 Futures TR Index,11668.59
+2020-09-30,Nifty 50 Futures Index,3754.62
+2020-10-30,Nifty 50,11642.4
+2020-10-30,Nifty 500,9581.65
+2020-10-30,Nifty50 Dividend Points,74.44
+2020-10-30,Nifty Dividend Opportunities 50,2411.3
+2020-10-30,Nifty Low Volatility 50,11524.77
+2020-10-30,Nifty Alpha 50,17165.85
+2020-10-30,Nifty50 Value 20,5724.7
+2020-10-30,NIFTY100 Quality 30,2772.75
+2020-10-30,Nifty100 Low Volatility 30,9517.95
+2020-10-30,NIFTY Alpha Low-Volatility 30,12224.25
+2020-10-30,NIFTY Alpha Quality Low-Volatility 30,10416.97
+2020-10-30,Nifty200 Momentum 30,12018.25
+2020-10-30,NIFTY500 Value 50,3000.87
+2020-10-30,NIFTY Midcap150 Quality 50,11007.83
+2020-10-30,Nifty 50 Arbitrage,1916.95
+2020-10-30,Nifty 50 Futures TR Index,12090.14
+2020-10-30,Nifty 50 Futures Index,3878.4
+2020-10-30,Nifty Smallcap 250,4976.7
+2020-10-30,Nifty Midcap 150,6494.7
+2020-10-30,NIFTY Quality Low-Volatility 30,8965.66
+2020-10-30,NIFTY200 Quality 30,10467.3
+2020-10-30,NIFTY Alpha Quality Value Low-Volatility 30,7855.07
+2020-10-30,NIFTY100 Alpha 30,7962.82
+2020-11-27,Nifty 50,12968.95
+2020-11-27,Nifty 500,10719.05
+2020-11-27,Nifty50 Dividend Points,79.54
+2020-11-27,Nifty Dividend Opportunities 50,2649.5
+2020-11-27,Nifty Low Volatility 50,12343.13
+2020-11-27,Nifty Alpha 50,19075.85
+2020-11-27,Nifty50 Value 20,6210.5
+2020-11-27,NIFTY100 Quality 30,3036.3
+2020-11-27,Nifty 50 Arbitrage,1917.42
+2020-11-27,Nifty100 Low Volatility 30,10147.4
+2020-11-27,NIFTY Alpha Low-Volatility 30,12835.5
+2020-11-27,NIFTY Quality Low-Volatility 30,9586.4
+2020-11-27,NIFTY Alpha Quality Low-Volatility 30,11011.42
+2020-11-27,NIFTY Alpha Quality Value Low-Volatility 30,8366.23
+2020-11-27,NIFTY200 Quality 30,11172.2
+2020-11-27,NIFTY Midcap150 Quality 50,12359.92
+2020-11-27,Nifty200 Momentum 30,12700.75
+2020-11-27,NIFTY500 Value 50,3562.19
+2020-11-27,NIFTY100 Alpha 30,8589.5
+2020-11-27,Nifty 50 Futures Index,4328.78
+2020-11-27,Nifty Midcap 150,7455.6
+2020-11-27,Nifty Smallcap 250,5604.3
+2020-11-27,Nifty 50 Futures TR Index,13531.67
+2020-12-31,Nifty 50,13981.75
+2020-12-31,Nifty 500,11518.3
+2020-12-31,Nifty50 Dividend Points,82.51
+2020-12-31,Nifty Dividend Opportunities 50,2857.35
+2020-12-31,Nifty Low Volatility 50,13088.08
+2020-12-31,Nifty Alpha 50,19836.8
+2020-12-31,Nifty50 Value 20,6840.95
+2020-12-31,NIFTY100 Quality 30,3301.25
+2020-12-31,NIFTY Alpha Quality Low-Volatility 30,11924.35
+2020-12-31,NIFTY200 Quality 30,12253.6
+2020-12-31,NIFTY Midcap150 Quality 50,13039.35
+2020-12-31,Nifty100 Low Volatility 30,10880.55
+2020-12-31,Nifty 50 Futures TR Index,14566.78
+2020-12-31,NIFTY Alpha Low-Volatility 30,13730.4
+2020-12-31,NIFTY Alpha Quality Value Low-Volatility 30,8986.4
+2020-12-31,Nifty200 Momentum 30,13654.7
+2020-12-31,Nifty 50 Futures Index,4644.58
+2020-12-31,NIFTY Quality Low-Volatility 30,10383.63
+2020-12-31,Nifty Smallcap 250,6076.2
+2020-12-31,NIFTY500 Value 50,3911.12
+2020-12-31,NIFTY100 Alpha 30,9167.84
+2020-12-31,Nifty 50 Arbitrage,1924.24
+2020-12-31,Nifty Midcap 150,7862.9
+2021-01-29,Nifty 50,13634.6
+2021-01-29,Nifty 500,11302.4
+2021-01-29,Nifty50 Dividend Points,86.4
+2021-01-29,Nifty Dividend Opportunities 50,2839.35
+2021-01-29,Nifty Low Volatility 50,12927.67
+2021-01-29,Nifty Alpha 50,19275.45
+2021-01-29,Nifty50 Value 20,6883.25
+2021-01-29,NIFTY100 Quality 30,3245.4
+2021-01-29,Nifty 50 Arbitrage,1924.29
+2021-01-29,NIFTY Alpha Quality Value Low-Volatility 30,8836.3
+2021-01-29,Nifty 50 Futures Index,4533.62
+2021-01-29,Nifty 50 Futures TR Index,14259.07
+2021-01-29,NIFTY200 Quality 30,12084.9
+2021-01-29,Nifty200 Momentum 30,13206.2
+2021-01-29,NIFTY500 Value 50,3961.39
+2021-01-29,NIFTY100 Alpha 30,8786.63
+2021-01-29,NIFTY Alpha Quality Low-Volatility 30,11799.08
+2021-01-29,NIFTY Midcap150 Quality 50,12920.95
+2021-01-29,Nifty Smallcap 250,6139.65
+2021-01-29,Nifty Midcap 150,7883.4
+2021-01-29,Nifty100 Low Volatility 30,10720.6
+2021-01-29,NIFTY Alpha Low-Volatility 30,13392.8
+2021-01-29,NIFTY Quality Low-Volatility 30,10253.63
+2021-02-26,Nifty 50,14529.15
+2021-02-26,Nifty 500,12181.4
+2021-02-26,Nifty50 Dividend Points,107.85
+2021-02-26,Nifty Dividend Opportunities 50,2967.8
+2021-02-26,Nifty Low Volatility 50,13172.83
+2021-02-26,Nifty Alpha 50,21475.1
+2021-02-26,Nifty50 Value 20,7075.15
+2021-02-26,NIFTY100 Quality 30,3258.5
+2021-02-26,Nifty 50 Futures TR Index,15151.84
+2021-02-26,Nifty100 Low Volatility 30,10966.85
+2021-02-26,NIFTY Alpha Low-Volatility 30,13467.15
+2021-02-26,NIFTY Quality Low-Volatility 30,10142.67
+2021-02-26,NIFTY Alpha Quality Low-Volatility 30,11766.86
+2021-02-26,NIFTY Alpha Quality Value Low-Volatility 30,8899.32
+2021-02-26,NIFTY200 Quality 30,11919.6
+2021-02-26,NIFTY Midcap150 Quality 50,13789.27
+2021-02-26,Nifty200 Momentum 30,14255.15
+2021-02-26,NIFTY500 Value 50,4808.61
+2021-02-26,NIFTY100 Alpha 30,9067.61
+2021-02-26,Nifty 50 Futures Index,4804.11
+2021-02-26,Nifty Midcap 150,8816.05
+2021-02-26,Nifty Smallcap 250,6892.75
+2021-02-26,Nifty 50 Arbitrage,1936.27
+2021-03-31,Nifty 50,14690.7
+2021-03-31,Nifty 500,12313.7
+2021-03-31,Nifty50 Dividend Points,0.0
+2021-03-31,Nifty Dividend Opportunities 50,3067.1
+2021-03-31,Nifty Low Volatility 50,13673.8
+2021-03-31,Nifty Alpha 50,22648.2
+2021-03-31,Nifty50 Value 20,7455.3
+2021-03-31,NIFTY100 Quality 30,3357.25
+2021-03-31,Nifty 50 Futures TR Index,15286.03
+2021-03-31,Nifty100 Low Volatility 30,11268.6
+2021-03-31,NIFTY Alpha Low-Volatility 30,14115.35
+2021-03-31,NIFTY Quality Low-Volatility 30,10520.69
+2021-03-31,NIFTY Alpha Quality Low-Volatility 30,12116.38
+2021-03-31,NIFTY Alpha Quality Value Low-Volatility 30,9148.38
+2021-03-31,NIFTY200 Quality 30,12425.85
+2021-03-31,NIFTY Midcap150 Quality 50,14195.36
+2021-03-31,Nifty200 Momentum 30,14935.1
+2021-03-31,NIFTY500 Value 50,4705.55
+2021-03-31,NIFTY100 Alpha 30,9417.69
+2021-03-31,Nifty 50 Futures Index,4830.57
+2021-03-31,Nifty Midcap 150,8988.9
+2021-03-31,Nifty Smallcap 250,6952.55
+2021-03-31,Nifty 50 Arbitrage,1947.64
+2021-04-30,Nifty 50,14631.1
+2021-04-30,Nifty 500,12364.35
+2021-04-30,Nifty50 Dividend Points,6.67
+2021-04-30,Nifty Dividend Opportunities 50,3033.9
+2021-04-30,Nifty Low Volatility 50,13745.82
+2021-04-30,Nifty Alpha 50,24547.7
+2021-04-30,Nifty50 Value 20,7409.35
+2021-04-30,NIFTY100 Quality 30,3266.8
+2021-04-30,NIFTY Midcap150 Quality 50,14233.29
+2021-04-30,Nifty Smallcap 250,7271.15
+2021-04-30,Nifty 50 Futures Index,4794.49
+2021-04-30,NIFTY Alpha Low-Volatility 30,14288.4
+2021-04-30,NIFTY Quality Low-Volatility 30,10386.65
+2021-04-30,NIFTY Alpha Quality Value Low-Volatility 30,9154.56
+2021-04-30,NIFTY200 Quality 30,12108.8
+2021-04-30,NIFTY100 Alpha 30,9978.7
+2021-04-30,Nifty200 Momentum 30,16351.85
+2021-04-30,NIFTY Alpha Quality Low-Volatility 30,12087.2
+2021-04-30,Nifty100 Low Volatility 30,11196.1
+2021-04-30,Nifty 50 Arbitrage,1953.27
+2021-04-30,Nifty 50 Futures TR Index,15217.67
+2021-04-30,Nifty Midcap 150,9128.7
+2021-04-30,NIFTY500 Value 50,4867.47
+2021-05-31,Nifty 50,15582.8
+2021-05-31,Nifty 500,13226.35
+2021-05-31,Nifty50 Dividend Points,33.83
+2021-05-31,Nifty Dividend Opportunities 50,3229.6
+2021-05-31,Nifty Low Volatility 50,14713.05
+2021-05-31,Nifty Alpha 50,26292.35
+2021-05-31,Nifty50 Value 20,7803.05
+2021-05-31,NIFTY100 Quality 30,3521.95
+2021-05-31,Nifty100 Low Volatility 30,12042.3
+2021-05-31,NIFTY Alpha Low-Volatility 30,15198.0
+2021-05-31,NIFTY Quality Low-Volatility 30,11200.79
+2021-05-31,NIFTY Alpha Quality Low-Volatility 30,12884.48
+2021-05-31,NIFTY Alpha Quality Value Low-Volatility 30,9781.63
+2021-05-31,NIFTY200 Quality 30,13063.1
+2021-05-31,NIFTY Midcap150 Quality 50,15155.58
+2021-05-31,Nifty200 Momentum 30,17124.4
+2021-05-31,NIFTY500 Value 50,5402.19
+2021-05-31,NIFTY100 Alpha 30,10836.38
+2021-05-31,Nifty 50 Futures TR Index,16154.79
+2021-05-31,Nifty 50 Futures Index,5074.17
+2021-05-31,Nifty Midcap 150,9714.95
+2021-05-31,Nifty Smallcap 250,8004.75
+2021-05-31,Nifty 50 Arbitrage,1966.54
+2021-06-30,Nifty 50,15721.5
+2021-06-30,Nifty 500,13473.55
+2021-06-30,Nifty50 Dividend Points,72.08
+2021-06-30,Nifty Dividend Opportunities 50,3345.8
+2021-06-30,Nifty Low Volatility 50,15169.2
+2021-06-30,Nifty Alpha 50,27135.0
+2021-06-30,Nifty50 Value 20,8064.55
+2021-06-30,NIFTY100 Quality 30,3619.85
+2021-06-30,Nifty 50 Futures TR Index,16330.47
+2021-06-30,Nifty100 Low Volatility 30,12302.3
+2021-06-30,NIFTY Alpha Low-Volatility 30,15701.25
+2021-06-30,NIFTY Quality Low-Volatility 30,11435.85
+2021-06-30,NIFTY Alpha Quality Low-Volatility 30,13160.39
+2021-06-30,NIFTY Alpha Quality Value Low-Volatility 30,10090.67
+2021-06-30,NIFTY200 Quality 30,13433.05
+2021-06-30,NIFTY Midcap150 Quality 50,16042.58
+2021-06-30,Nifty200 Momentum 30,17842.65
+2021-06-30,NIFTY500 Value 50,5544.28
+2021-06-30,NIFTY100 Alpha 30,10854.23
+2021-06-30,Nifty 50 Futures Index,5114.02
+2021-06-30,Nifty Midcap 150,10182.05
+2021-06-30,Nifty Smallcap 250,8452.25
+2021-06-30,Nifty 50 Arbitrage,1972.35
+2021-07-30,Nifty 50,15763.05
+2021-07-30,Nifty 500,13664.25
+2021-07-30,Nifty50 Dividend Points,99.58
+2021-07-30,Nifty Dividend Opportunities 50,3402.85
+2021-07-30,Nifty Low Volatility 50,15594.26
+2021-07-30,Nifty Alpha 50,28513.05
+2021-07-30,Nifty50 Value 20,8173.45
+2021-07-30,NIFTY100 Quality 30,3634.95
+2021-07-30,Nifty 50 Futures TR Index,16369.51
+2021-07-30,Nifty100 Low Volatility 30,12337.95
+2021-07-30,NIFTY Alpha Low-Volatility 30,16112.75
+2021-07-30,NIFTY Quality Low-Volatility 30,11582.44
+2021-07-30,NIFTY Alpha Quality Low-Volatility 30,13449.94
+2021-07-30,NIFTY Alpha Quality Value Low-Volatility 30,10248.72
+2021-07-30,NIFTY200 Quality 30,13745.75
+2021-07-30,NIFTY Midcap150 Quality 50,16844.98
+2021-07-30,Nifty200 Momentum 30,18737.05
+2021-07-30,NIFTY500 Value 50,5640.08
+2021-07-30,NIFTY100 Alpha 30,11022.45
+2021-07-30,Nifty 50 Futures Index,5110.86
+2021-07-30,Nifty Midcap 150,10506.15
+2021-07-30,Nifty Smallcap 250,9131.3
+2021-07-30,Nifty 50 Arbitrage,1979.98
+2021-08-31,Nifty 50,17132.2
+2021-08-31,Nifty 500,14555.9
+2021-08-31,Nifty50 Dividend Points,107.85
+2021-08-31,Nifty Dividend Opportunities 50,3635.5
+2021-08-31,Nifty Low Volatility 50,16313.93
+2021-08-31,Nifty Alpha 50,30213.4
+2021-08-31,Nifty50 Value 20,8799.55
+2021-08-31,NIFTY100 Quality 30,3897.8
+2021-08-31,Nifty 50 Futures TR Index,17792.5
+2021-08-31,Nifty 50 Arbitrage,1985.27
+2021-08-31,Nifty100 Low Volatility 30,13174.25
+2021-08-31,NIFTY Alpha Low-Volatility 30,17316.75
+2021-08-31,NIFTY Quality Low-Volatility 30,12414.31
+2021-08-31,NIFTY Alpha Quality Low-Volatility 30,14357.74
+2021-08-31,NIFTY Alpha Quality Value Low-Volatility 30,10933.68
+2021-08-31,NIFTY200 Quality 30,14606.2
+2021-08-31,NIFTY Midcap150 Quality 50,17051.57
+2021-08-31,Nifty200 Momentum 30,19420.55
+2021-08-31,NIFTY500 Value 50,5583.1
+2021-08-31,NIFTY100 Alpha 30,12354.79
+2021-08-31,Nifty 50 Futures Index,5537.47
+2021-08-31,Nifty Midcap 150,10726.0
+2021-08-31,Nifty Smallcap 250,8854.85
+2021-09-30,Nifty 50,17618.15
+2021-09-30,Nifty 500,15052.65
+2021-09-30,Nifty50 Dividend Points,116.92
+2021-09-30,Nifty Dividend Opportunities 50,3747.1
+2021-09-30,Nifty Low Volatility 50,16467.75
+2021-09-30,Nifty Alpha 50,31641.8
+2021-09-30,Nifty50 Value 20,9082.25
+2021-09-30,NIFTY100 Quality 30,4023.2
+2021-09-30,Nifty Midcap 150,11361.35
+2021-09-30,Nifty 50 Futures TR Index,18345.37
+2021-09-30,Nifty100 Low Volatility 30,13603.9
+2021-09-30,NIFTY Alpha Low-Volatility 30,17649.6
+2021-09-30,Nifty200 Momentum 30,19793.4
+2021-09-30,Nifty 50 Arbitrage,1986.98
+2021-09-30,NIFTY Quality Low-Volatility 30,12707.26
+2021-09-30,NIFTY Midcap150 Quality 50,17561.37
+2021-09-30,NIFTY100 Alpha 30,12303.0
+2021-09-30,NIFTY Alpha Quality Low-Volatility 30,14740.74
+2021-09-30,Nifty Smallcap 250,9364.5
+2021-09-30,NIFTY Alpha Quality Value Low-Volatility 30,11255.08
+2021-09-30,NIFTY200 Quality 30,15076.2
+2021-09-30,NIFTY500 Value 50,6117.47
+2021-09-30,Nifty 50 Futures Index,5692.44
+2021-10-29,Nifty 50,17671.65
+2021-10-29,Nifty 500,15086.9
+2021-10-29,Nifty50 Dividend Points,138.28
+2021-10-29,Nifty Dividend Opportunities 50,3645.8
+2021-10-29,Nifty Low Volatility 50,16015.22
+2021-10-29,Nifty Alpha 50,31388.8
+2021-10-29,Nifty50 Value 20,8744.3
+2021-10-29,NIFTY100 Quality 30,3884.3
+2021-10-29,Nifty 50 Futures TR Index,18451.34
+2021-10-29,Nifty 50 Arbitrage,1991.43
+2021-10-29,NIFTY Alpha Low-Volatility 30,17119.05
+2021-10-29,NIFTY Quality Low-Volatility 30,12367.46
+2021-10-29,NIFTY Alpha Quality Low-Volatility 30,14423.48
+2021-10-29,NIFTY Alpha Quality Value Low-Volatility 30,10886.49
+2021-10-29,NIFTY200 Quality 30,14665.8
+2021-10-29,NIFTY Midcap150 Quality 50,17652.19
+2021-10-29,Nifty200 Momentum 30,20399.3
+2021-10-29,NIFTY500 Value 50,6256.1
+2021-10-29,NIFTY100 Alpha 30,12303.33
+2021-10-29,Nifty 50 Futures Index,5708.74
+2021-10-29,Nifty Midcap 150,11390.85
+2021-10-29,Nifty Smallcap 250,9376.85
+2021-10-29,Nifty100 Low Volatility 30,13138.35
+2021-11-30,Nifty 50,16983.2
+2021-11-30,Nifty 500,14648.35
+2021-11-30,Nifty50 Dividend Points,149.08
+2021-11-30,Nifty Dividend Opportunities 50,3574.85
+2021-11-30,Nifty Low Volatility 50,15680.57
+2021-11-30,Nifty Alpha 50,32234.85
+2021-11-30,Nifty50 Value 20,8620.0
+2021-11-30,NIFTY100 Quality 30,3790.75
+2021-11-30,Nifty 50 Futures TR Index,17747.8
+2021-11-30,Nifty 50 Arbitrage,1997.39
+2021-11-30,NIFTY Alpha Low-Volatility 30,16909.55
+2021-11-30,NIFTY Quality Low-Volatility 30,12085.28
+2021-11-30,NIFTY Alpha Quality Low-Volatility 30,14239.86
+2021-11-30,NIFTY Alpha Quality Value Low-Volatility 30,10619.82
+2021-11-30,NIFTY200 Quality 30,14478.7
+2021-11-30,NIFTY Midcap150 Quality 50,17435.65
+2021-11-30,Nifty200 Momentum 30,19942.7
+2021-11-30,NIFTY500 Value 50,5852.85
+2021-11-30,NIFTY100 Alpha 30,12474.33
+2021-11-30,Nifty 50 Futures Index,5473.34
+2021-11-30,Nifty Midcap 150,11223.55
+2021-11-30,Nifty Smallcap 250,9336.2
+2021-11-30,Nifty100 Low Volatility 30,12933.05
+2021-12-31,Nifty 50,17354.05
+2021-12-31,Nifty 500,14996.2
+2021-12-31,Nifty50 Dividend Points,154.6
+2021-12-31,Nifty Dividend Opportunities 50,3718.3
+2021-12-31,Nifty Low Volatility 50,16022.97
+2021-12-31,Nifty Alpha 50,34605.05
+2021-12-31,Nifty50 Value 20,9174.35
+2021-12-31,NIFTY100 Quality 30,3967.65
+2021-12-31,NIFTY200 Quality 30,15166.0
+2021-12-31,Nifty 50 Futures TR Index,18145.81
+2021-12-31,NIFTY Alpha Quality Value Low-Volatility 30,11074.59
+2021-12-31,Nifty 50 Arbitrage,2004.26
+2021-12-31,Nifty 50 Futures Index,5577.76
+2021-12-31,Nifty Midcap 150,11543.55
+2021-12-31,NIFTY500 Value 50,5934.66
+2021-12-31,NIFTY100 Alpha 30,12810.02
+2021-12-31,Nifty Smallcap 250,9840.0
+2021-12-31,Nifty100 Low Volatility 30,13230.15
+2021-12-31,NIFTY Alpha Low-Volatility 30,17758.75
+2021-12-31,NIFTY Quality Low-Volatility 30,12550.62
+2021-12-31,NIFTY Midcap150 Quality 50,17802.02
+2021-12-31,Nifty200 Momentum 30,20774.7
+2021-12-31,NIFTY Alpha Quality Low-Volatility 30,14877.95
+2022-01-31,Nifty 50,17339.85
+2022-01-31,Nifty 500,14921.45
+2022-01-31,Nifty50 Dividend Points,159.08
+2022-01-31,Nifty Dividend Opportunities 50,3690.5
+2022-01-31,Nifty Low Volatility 50,15655.42
+2022-01-31,Nifty Alpha 50,33759.45
+2022-01-31,Nifty50 Value 20,8959.75
+2022-01-31,NIFTY100 Quality 30,3798.0
+2022-01-31,Nifty 50 Futures Index,5700.72
+2022-01-31,Nifty100 Low Volatility 30,12939.15
+2022-01-31,NIFTY Alpha Low-Volatility 30,16690.65
+2022-01-31,NIFTY Alpha Quality Value Low-Volatility 30,10684.32
+2022-01-31,NIFTY200 Quality 30,14298.85
+2022-01-31,NIFTY Midcap150 Quality 50,17271.75
+2022-01-31,NIFTY500 Value 50,6329.11
+2022-01-31,Nifty Smallcap 250,9813.1
+2022-01-31,Nifty Midcap 150,11413.65
+2022-01-31,NIFTY Quality Low-Volatility 30,12099.08
+2022-01-31,NIFTY Alpha Quality Low-Volatility 30,14125.88
+2022-01-31,NIFTY100 Alpha 30,12283.24
+2022-01-31,Nifty 50 Futures TR Index,18608.65
+2022-01-31,Nifty 50 Arbitrage,1977.1
+2022-01-31,Nifty200 Momentum 30,19897.25
+2022-02-28,Nifty 50,16793.9
+2022-02-28,Nifty 500,14307.95
+2022-02-28,Nifty50 Dividend Points,189.17
+2022-02-28,Nifty Dividend Opportunities 50,3557.0
+2022-02-28,Nifty Low Volatility 50,14998.39
+2022-02-28,Nifty Alpha 50,31885.3
+2022-02-28,Nifty50 Value 20,8694.05
+2022-02-28,NIFTY100 Quality 30,3732.5
+2022-02-28,Nifty Smallcap 250,8887.65
+2022-02-28,NIFTY500 Value 50,6099.13
+2022-02-28,NIFTY100 Alpha 30,12399.49
+2022-02-28,Nifty Midcap 150,10621.0
+2022-02-28,Nifty 50 Futures Index,5354.9
+2022-02-28,NIFTY200 Quality 30,14042.5
+2022-02-28,Nifty 50 Futures TR Index,17534.59
+2022-02-28,Nifty200 Momentum 30,19335.2
+2022-02-28,NIFTY Midcap150 Quality 50,16159.3
+2022-02-28,NIFTY Alpha Quality Value Low-Volatility 30,10424.34
+2022-02-28,NIFTY Alpha Quality Low-Volatility 30,13783.98
+2022-02-28,NIFTY Quality Low-Volatility 30,11825.49
+2022-02-28,NIFTY Alpha Low-Volatility 30,16405.5
+2022-02-28,Nifty100 Low Volatility 30,12464.55
+2022-02-28,Nifty 50 Arbitrage,2019.97
+2022-03-31,Nifty 50,17464.75
+2022-03-31,Nifty 500,14894.5
+2022-03-31,Nifty50 Dividend Points,189.37
+2022-03-31,Nifty Dividend Opportunities 50,3705.9
+2022-03-31,Nifty Low Volatility 50,15243.32
+2022-03-31,Nifty Alpha 50,35463.05
+2022-03-31,Nifty50 Value 20,9122.4
+2022-03-31,NIFTY100 Quality 30,3785.3
+2022-03-31,Nifty Smallcap 250,9441.45
+2022-03-31,Nifty Midcap 150,11131.1
+2022-03-31,Nifty 50 Futures TR Index,18322.03
+2022-03-31,NIFTY500 Value 50,6340.31
+2022-03-31,Nifty 50 Futures Index,5576.13
+2022-03-31,Nifty100 Low Volatility 30,12713.3
+2022-03-31,NIFTY Alpha Low-Volatility 30,16839.95
+2022-03-31,NIFTY Alpha Quality Low-Volatility 30,14197.15
+2022-03-31,NIFTY Alpha Quality Value Low-Volatility 30,10701.1
+2022-03-31,NIFTY200 Quality 30,14361.55
+2022-03-31,NIFTY Midcap150 Quality 50,16679.45
+2022-03-31,Nifty200 Momentum 30,20314.7
+2022-03-31,NIFTY Quality Low-Volatility 30,12028.61
+2022-03-31,NIFTY100 Alpha 30,12979.75
+2022-03-31,Nifty 50 Arbitrage,2022.09
+2022-04-29,Nifty 50,17102.55
+2022-04-29,Nifty 500,14783.35
+2022-04-29,Nifty50 Dividend Points,6.78
+2022-04-29,Nifty Dividend Opportunities 50,3639.75
+2022-04-29,Nifty Low Volatility 50,15516.07
+2022-04-29,Nifty Alpha 50,34333.15
+2022-04-29,Nifty50 Value 20,8752.65
+2022-04-29,NIFTY100 Quality 30,3746.35
+2022-04-29,Nifty 50 Futures TR Index,17921.83
+2022-04-29,Nifty 50 Arbitrage,2029.22
+2022-04-29,Nifty100 Low Volatility 30,12836.3
+2022-04-29,NIFTY Alpha Low-Volatility 30,16650.2
+2022-04-29,NIFTY Quality Low-Volatility 30,12014.72
+2022-04-29,NIFTY Alpha Quality Value Low-Volatility 30,10674.56
+2022-04-29,NIFTY200 Quality 30,14235.6
+2022-04-29,NIFTY Midcap150 Quality 50,16551.15
+2022-04-29,Nifty200 Momentum 30,19443.35
+2022-04-29,NIFTY500 Value 50,6420.4
+2022-04-29,NIFTY100 Alpha 30,12813.9
+2022-04-29,Nifty 50 Futures Index,5436.52
+2022-04-29,Nifty Midcap 150,11201.95
+2022-04-29,Nifty Smallcap 250,9493.3
+2022-04-29,NIFTY Alpha Quality Low-Volatility 30,14020.68
+2022-05-31,Nifty 50,16584.55
+2022-05-31,Nifty 500,14119.6
+2022-05-31,Nifty50 Dividend Points,72.36
+2022-05-31,Nifty Dividend Opportunities 50,3539.65
+2022-05-31,Nifty Low Volatility 50,15247.96
+2022-05-31,Nifty Alpha 50,30173.5
+2022-05-31,Nifty50 Value 20,8518.45
+2022-05-31,NIFTY100 Quality 30,3651.9
+2022-05-31,Nifty 50 Futures TR Index,17409.63
+2022-05-31,Nifty 50 Arbitrage,2039.86
+2022-05-31,Nifty100 Low Volatility 30,12696.25
+2022-05-31,NIFTY Alpha Low-Volatility 30,15850.05
+2022-05-31,NIFTY Quality Low-Volatility 30,11822.15
+2022-05-31,NIFTY Alpha Quality Value Low-Volatility 30,10511.67
+2022-05-31,NIFTY200 Quality 30,13794.7
+2022-05-31,NIFTY Midcap150 Quality 50,15764.75
+2022-05-31,Nifty200 Momentum 30,17969.65
+2022-05-31,NIFTY500 Value 50,5973.92
+2022-05-31,NIFTY100 Alpha 30,11239.26
+2022-05-31,Nifty 50 Futures Index,5260.52
+2022-05-31,Nifty Midcap 150,10616.3
+2022-05-31,Nifty Smallcap 250,8673.1
+2022-05-31,NIFTY Alpha Quality Low-Volatility 30,13510.55
+2022-06-30,Nifty 50,15780.25
+2022-06-30,Nifty 500,13387.55
+2022-06-30,Nifty50 Dividend Points,95.01
+2022-06-30,Nifty Dividend Opportunities 50,3339.65
+2022-06-30,Nifty Low Volatility 50,14458.17
+2022-06-30,Nifty Alpha 50,26214.1
+2022-06-30,Nifty50 Value 20,8078.75
+2022-06-30,NIFTY100 Quality 30,3490.5
+2022-06-30,Nifty Smallcap 250,8088.6
+2022-06-30,Nifty Midcap 150,10042.8
+2022-06-30,Nifty 50 Futures Index,4998.6
+2022-06-30,Nifty 50 Futures TR Index,16609.47
+2022-06-30,Nifty 50 Arbitrage,2043.65
+2022-06-30,Nifty100 Low Volatility 30,11985.55
+2022-06-30,NIFTY Alpha Low-Volatility 30,14913.65
+2022-06-30,NIFTY Quality Low-Volatility 30,11202.56
+2022-06-30,NIFTY Alpha Quality Low-Volatility 30,12728.89
+2022-06-30,NIFTY Alpha Quality Value Low-Volatility 30,10018.88
+2022-06-30,Nifty200 Momentum 30,16361.5
+2022-06-30,NIFTY500 Value 50,5541.62
+2022-06-30,NIFTY200 Quality 30,13077.95
+2022-06-30,NIFTY Midcap150 Quality 50,15003.1
+2022-06-30,NIFTY100 Alpha 30,10547.94
+2022-07-29,Nifty 50,17158.25
+2022-07-29,Nifty 500,14665.65
+2022-07-29,Nifty50 Dividend Points,121.42
+2022-07-29,Nifty Dividend Opportunities 50,3621.65
+2022-07-29,Nifty Low Volatility 50,15680.63
+2022-07-29,Nifty Alpha 50,28286.15
+2022-07-29,Nifty50 Value 20,8725.3
+2022-07-29,NIFTY100 Quality 30,3860.35
+2022-07-29,Nifty 50 Futures TR Index,18200.61
+2022-07-29,Nifty Smallcap 250,8790.55
+2022-07-29,Nifty Midcap 150,11194.7
+2022-07-29,Nifty200 Momentum 30,17906.9
+2022-07-29,NIFTY100 Alpha 30,11710.1
+2022-07-29,NIFTY500 Value 50,6055.32
+2022-07-29,Nifty100 Low Volatility 30,12925.05
+2022-07-29,NIFTY Alpha Low-Volatility 30,16377.35
+2022-07-29,NIFTY Quality Low-Volatility 30,12278.03
+2022-07-29,NIFTY Alpha Quality Low-Volatility 30,13969.05
+2022-07-29,NIFTY Alpha Quality Value Low-Volatility 30,10967.88
+2022-07-29,NIFTY200 Quality 30,14420.9
+2022-07-29,NIFTY Midcap150 Quality 50,16336.95
+2022-07-29,Nifty200 Alpha 30,12056.63
+2022-07-29,Nifty 50 Futures Index,5455.46
+2022-07-29,Nifty 50 Arbitrage,2043.87
+2022-08-30,Nifty 50,17759.3
+2022-08-30,Nifty 500,15325.05
+2022-08-30,Nifty50 Dividend Points,157.73
+2022-08-30,Nifty Dividend Opportunities 50,3698.3
+2022-08-30,Nifty Low Volatility 50,16120.08
+2022-08-30,Nifty Alpha 50,29957.6
+2022-08-30,Nifty50 Value 20,8885.0
+2022-08-30,NIFTY100 Quality 30,3951.0
+2022-08-30,Nifty 50 Futures TR Index,18870.08
+2022-08-30,Nifty Smallcap 250,9285.8
+2022-08-30,Nifty Midcap 150,11867.0
+2022-08-30,Nifty200 Momentum 30,19405.55
+2022-08-30,NIFTY100 Alpha 30,12741.13
+2022-08-30,NIFTY500 Value 50,6372.26
+2022-08-30,Nifty100 Low Volatility 30,13293.05
+2022-08-30,NIFTY Alpha Low-Volatility 30,17014.2
+2022-08-30,NIFTY Quality Low-Volatility 30,12509.07
+2022-08-30,NIFTY Alpha Quality Low-Volatility 30,14170.58
+2022-08-30,NIFTY Alpha Quality Value Low-Volatility 30,11268.99
+2022-08-30,NIFTY200 Quality 30,14792.25
+2022-08-30,NIFTY Midcap150 Quality 50,17024.85
+2022-08-30,Nifty200 Alpha 30,13082.51
+2022-08-30,Nifty Midcap150 Momentum 50,33116.87
+2022-08-30,Nifty 50 Futures Index,5629.09
+2022-08-30,Nifty 50 Arbitrage,2052.83
+2022-09-30,Nifty 50,17094.35
+2022-09-30,Nifty 500,14829.35
+2022-09-30,Nifty50 Dividend Points,157.73
+2022-09-30,Nifty Dividend Opportunities 50,3567.65
+2022-09-30,Nifty Low Volatility 50,15715.37
+2022-09-30,Nifty Alpha 50,29586.2
+2022-09-30,Nifty50 Value 20,8550.6
+2022-09-30,NIFTY100 Quality 30,3846.6
+2022-09-30,Nifty 50 Futures TR Index,18150.09
+2022-09-30,Nifty Smallcap 250,9198.75
+2022-09-30,Nifty Midcap 150,11654.45
+2022-09-30,NIFTY100 Alpha 30,12517.1
+2022-09-30,NIFTY500 Value 50,6034.29
+2022-09-30,Nifty100 Low Volatility 30,12859.05
+2022-09-30,NIFTY Alpha Low-Volatility 30,16962.1
+2022-09-30,NIFTY Quality Low-Volatility 30,12232.22
+2022-09-30,NIFTY Alpha Quality Low-Volatility 30,13890.52
+2022-09-30,NIFTY Alpha Quality Value Low-Volatility 30,11105.53
+2022-09-30,NIFTY200 Quality 30,14337.4
+2022-09-30,NIFTY Midcap150 Quality 50,16699.45
+2022-09-30,Nifty200 Momentum 30,19130.55
+2022-09-30,Nifty200 Alpha 30,13075.75
+2022-09-30,Nifty Midcap150 Momentum 50,33143.91
+2022-09-30,Nifty 50 Futures Index,5387.98
+2022-09-30,Nifty 50 Arbitrage,2061.46
+2022-10-31,Nifty 50,18012.2
+2022-10-31,Nifty 500,15424.0
+2022-10-31,Nifty50 Dividend Points,177.03
+2022-10-31,Nifty Dividend Opportunities 50,3749.25
+2022-10-31,Nifty Low Volatility 50,16105.74
+2022-10-31,Nifty Alpha 50,30520.5
+2022-10-31,Nifty50 Value 20,9013.35
+2022-10-31,NIFTY100 Quality 30,3936.1
+2022-10-31,NIFTY100 Alpha 30,13003.32
+2022-10-31,NIFTY500 Value 50,6435.24
+2022-10-31,Nifty100 Low Volatility 30,13229.65
+2022-10-31,NIFTY Alpha Low-Volatility 30,17473.05
+2022-10-31,NIFTY Quality Low-Volatility 30,12393.37
+2022-10-31,NIFTY Alpha Quality Low-Volatility 30,14131.81
+2022-10-31,NIFTY Alpha Quality Value Low-Volatility 30,11478.59
+2022-10-31,NIFTY200 Quality 30,14532.9
+2022-10-31,NIFTY Midcap150 Quality 50,16424.55
+2022-10-31,Nifty200 Momentum 30,20019.85
+2022-10-31,Nifty200 Alpha 30,13783.81
+2022-10-31,Nifty Midcap150 Momentum 50,33895.35
+2022-10-31,Nifty 50 Futures Index,5673.12
+2022-10-31,Nifty 50 Arbitrage,2067.98
+2022-10-31,Nifty 50 Futures TR Index,19212.64
+2022-10-31,Nifty Smallcap 250,9372.0
+2022-10-31,Nifty Midcap 150,11868.15
+2022-11-30,Nifty 50,18758.35
+2022-11-30,Nifty 500,15946.15
+2022-11-30,Nifty50 Dividend Points,183.04
+2022-11-30,Nifty Dividend Opportunities 50,3907.65
+2022-11-30,Nifty Low Volatility 50,16635.52
+2022-11-30,Nifty Alpha 50,30688.1
+2022-11-30,Nifty50 Value 20,9406.4
+2022-11-30,NIFTY100 Quality 30,4031.35
+2022-11-30,Nifty 50 Futures TR Index,20076.45
+2022-11-30,Nifty Smallcap 250,9651.05
+2022-11-30,Nifty Midcap 150,12093.5
+2022-11-30,NIFTY100 Alpha 30,13048.48
+2022-11-30,NIFTY500 Value 50,6954.91
+2022-11-30,Nifty100 Low Volatility 30,13771.4
+2022-11-30,NIFTY Alpha Low-Volatility 30,17808.6
+2022-11-30,NIFTY Quality Low-Volatility 30,12810.51
+2022-11-30,NIFTY Alpha Quality Low-Volatility 30,14623.08
+2022-11-30,NIFTY Alpha Quality Value Low-Volatility 30,11883.74
+2022-11-30,NIFTY200 Quality 30,14912.85
+2022-11-30,NIFTY Midcap150 Quality 50,16608.2
+2022-11-30,Nifty200 Momentum 30,20264.3
+2022-11-30,Nifty200 Alpha 30,13865.51
+2022-11-30,Nifty Midcap150 Momentum 50,33847.33
+2022-11-30,Nifty 50 Futures Index,5897.08
+2022-11-30,Nifty 50 Arbitrage,2076.59
+2022-12-30,Nifty 50,18105.3
+2022-12-30,Nifty 500,15448.85
+2022-12-30,Nifty50 Dividend Points,183.04
+2022-12-30,Nifty Dividend Opportunities 50,3788.15
+2022-12-30,Nifty Low Volatility 50,16004.77
+2022-12-30,Nifty Alpha 50,29685.5
+2022-12-30,Nifty50 Value 20,9093.6
+2022-12-30,NIFTY100 Quality 30,3867.1
+2022-12-30,Nifty 50 Futures TR Index,19356.47
+2022-12-30,Nifty Smallcap 250,9481.25
+2022-12-30,Nifty Midcap 150,11885.75
+2022-12-30,NIFTY100 Alpha 30,12505.71
+2022-12-30,NIFTY500 Value 50,7058.28
+2022-12-30,Nifty100 Low Volatility 30,13236.25
+2022-12-30,NIFTY Alpha Low-Volatility 30,17010.35
+2022-12-30,NIFTY Quality Low-Volatility 30,12361.73
+2022-12-30,NIFTY Alpha Quality Low-Volatility 30,13955.84
+2022-12-30,NIFTY Alpha Quality Value Low-Volatility 30,11435.95
+2022-12-30,NIFTY200 Quality 30,14208.25
+2022-12-30,NIFTY Midcap150 Quality 50,16031.05
+2022-12-30,Nifty200 Momentum 30,19444.95
+2022-12-30,Nifty200 Alpha 30,13357.03
+2022-12-30,Nifty Midcap150 Momentum 50,32311.43
+2022-12-30,Nifty 50 Futures Index,5654.58
+2022-12-30,Nifty 50 Arbitrage,2088.29
+2023-01-31,Nifty 50,17662.15
+2023-01-31,Nifty 500,14935.5
+2023-01-31,Nifty50 Dividend Points,185.77
+2023-01-31,Nifty Dividend Opportunities 50,3881.8
+2023-01-31,Nifty Low Volatility 50,15789.56
+2023-01-31,Nifty Alpha 50,27358.05
+2023-01-31,Nifty50 Value 20,9331.2
+2023-01-31,NIFTY100 Quality 30,3852.3
+2023-01-31,Nifty 50 Arbitrage,2096.44
+2023-01-31,Nifty 50 Futures Index,5501.71
+2023-01-31,Nifty Smallcap 250,9261.7
+2023-01-31,Nifty Midcap 150,11596.65
+2023-01-31,NIFTY100 Alpha 30,11160.79
+2023-01-31,NIFTY500 Value 50,7115.05
+2023-01-31,Nifty100 Low Volatility 30,13127.85
+2023-01-31,NIFTY Alpha Low-Volatility 30,16778.0
+2023-01-31,NIFTY Quality Low-Volatility 30,12203.66
+2023-01-31,NIFTY Alpha Quality Low-Volatility 30,13793.85
+2023-01-31,NIFTY Alpha Quality Value Low-Volatility 30,11286.06
+2023-01-31,NIFTY200 Quality 30,14110.95
+2023-01-31,NIFTY Midcap150 Quality 50,15895.2
+2023-01-31,Nifty200 Momentum 30,18610.65
+2023-01-31,Nifty200 Alpha 30,12838.22
+2023-01-31,Nifty Midcap150 Momentum 50,31359.23
+2023-01-31,Nifty 50 Futures TR Index,18944.3
+2023-02-28,Nifty 50,17303.95
+2023-02-28,Nifty 500,14518.75
+2023-02-28,Nifty50 Dividend Points,199.72
+2023-02-28,Nifty Dividend Opportunities 50,3843.45
+2023-02-28,Nifty Low Volatility 50,15431.88
+2023-02-28,Nifty Alpha 50,25277.2
+2023-02-28,Nifty50 Value 20,9189.55
+2023-02-28,NIFTY100 Quality 30,3824.85
+2023-02-28,Nifty 50 Futures Index,5347.28
+2023-02-28,Nifty 50 Futures TR Index,18510.29
+2023-02-28,Nifty Smallcap 250,8924.15
+2023-02-28,Nifty Midcap 150,11411.25
+2023-02-28,NIFTY100 Alpha 30,9716.81
+2023-02-28,NIFTY500 Value 50,6735.88
+2023-02-28,Nifty100 Low Volatility 30,12898.95
+2023-02-28,NIFTY Alpha Low-Volatility 30,16539.85
+2023-02-28,NIFTY Quality Low-Volatility 30,11946.16
+2023-02-28,NIFTY Alpha Quality Low-Volatility 30,13628.09
+2023-02-28,NIFTY Alpha Quality Value Low-Volatility 30,11207.2
+2023-02-28,NIFTY200 Quality 30,14025.55
+2023-02-28,NIFTY Midcap150 Quality 50,15723.75
+2023-02-28,Nifty200 Momentum 30,17890.95
+2023-02-28,Nifty200 Alpha 30,12437.79
+2023-02-28,Nifty Midcap150 Momentum 50,31226.25
+2023-02-28,Nifty 50 Arbitrage,2112.21
+2023-03-31,Nifty 50,17359.75
+2023-03-31,Nifty 500,14557.85
+2023-03-31,Nifty50 Dividend Points,0.0
+2023-03-31,Nifty Dividend Opportunities 50,3874.6
+2023-03-31,Nifty Low Volatility 50,15567.29
+2023-03-31,Nifty Alpha 50,25993.55
+2023-03-31,Nifty50 Value 20,9197.4
+2023-03-31,NIFTY100 Quality 30,3816.15
+2023-03-31,Nifty 50 Futures Index,5326.54
+2023-03-31,Nifty 50 Futures TR Index,18551.05
+2023-03-31,Nifty Smallcap 250,8787.9
+2023-03-31,Nifty Midcap 150,11352.25
+2023-03-31,NIFTY100 Alpha 30,10192.33
+2023-03-31,NIFTY500 Value 50,6887.29
+2023-03-31,Nifty100 Low Volatility 30,12996.85
+2023-03-31,NIFTY Alpha Low-Volatility 30,16779.0
+2023-03-31,NIFTY Quality Low-Volatility 30,12019.96
+2023-03-31,NIFTY Alpha Quality Low-Volatility 30,13768.12
+2023-03-31,NIFTY Alpha Quality Value Low-Volatility 30,11392.81
+2023-03-31,NIFTY200 Quality 30,14014.15
+2023-03-31,NIFTY Midcap150 Quality 50,15269.0
+2023-03-31,Nifty200 Momentum 30,18257.05
+2023-03-31,Nifty200 Alpha 30,12671.72
+2023-03-31,Nifty Midcap150 Momentum 50,31284.8
+2023-03-31,Nifty Smallcap250 Quality 50,14900.5
+2023-03-31,Nifty 50 Arbitrage,2128.06
+2023-04-28,Nifty 50,18065.0
+2023-04-28,Nifty 500,15219.55
+2023-04-28,Nifty50 Dividend Points,7.1
+2023-04-28,Nifty Dividend Opportunities 50,3953.65
+2023-04-28,Nifty Low Volatility 50,16180.39
+2023-04-28,Nifty Alpha 50,27659.4
+2023-04-28,Nifty50 Value 20,9285.4
+2023-04-28,NIFTY100 Quality 30,3948.7
+2023-04-28,Nifty 50 Futures TR Index,19293.67
+2023-04-28,Nifty Smallcap 250,9392.6
+2023-04-28,Nifty Midcap 150,11943.55
+2023-04-28,NIFTY100 Alpha 30,10787.16
+2023-04-28,NIFTY500 Value 50,7323.81
+2023-04-28,Nifty100 Low Volatility 30,13476.75
+2023-04-28,NIFTY Alpha Low-Volatility 30,17571.35
+2023-04-28,NIFTY Quality Low-Volatility 30,12507.08
+2023-04-28,NIFTY Alpha Quality Low-Volatility 30,14408.79
+2023-04-28,NIFTY Alpha Quality Value Low-Volatility 30,11914.43
+2023-04-28,NIFTY200 Quality 30,14596.3
+2023-04-28,NIFTY Midcap150 Quality 50,15983.95
+2023-04-28,Nifty200 Momentum 30,19315.75
+2023-04-28,Nifty200 Alpha 30,13535.43
+2023-04-28,Nifty Midcap150 Momentum 50,32738.63
+2023-04-28,Nifty Smallcap250 Quality 50,15769.44
+2023-04-28,Nifty 50 Futures Index,5509.61
+2023-04-28,Nifty 50 Arbitrage,2141.1
+2023-05-31,Nifty 50,18534.4
+2023-05-31,Nifty 500,15766.4
+2023-05-31,Nifty50 Dividend Points,55.36
+2023-05-31,Nifty Dividend Opportunities 50,4104.5
+2023-05-31,Nifty Low Volatility 50,16853.79
+2023-05-31,Nifty Alpha 50,29305.7
+2023-05-31,Nifty50 Value 20,9610.4
+2023-05-31,NIFTY100 Quality 30,4182.8
+2023-05-31,Nifty 50 Futures Index,5641.2
+2023-05-31,Nifty 50 Futures TR Index,19880.84
+2023-05-31,Nifty Smallcap 250,9913.4
+2023-05-31,Nifty Midcap 150,12623.35
+2023-05-31,NIFTY100 Alpha 30,11314.95
+2023-05-31,NIFTY500 Value 50,7389.13
+2023-05-31,Nifty100 Low Volatility 30,13965.35
+2023-05-31,NIFTY Alpha Low-Volatility 30,18180.95
+2023-05-31,NIFTY Quality Low-Volatility 30,13013.84
+2023-05-31,NIFTY Alpha Quality Low-Volatility 30,15090.72
+2023-05-31,NIFTY Alpha Quality Value Low-Volatility 30,12461.1
+2023-05-31,NIFTY200 Quality 30,15285.35
+2023-05-31,NIFTY Midcap150 Quality 50,16794.1
+2023-05-31,Nifty200 Momentum 30,20459.9
+2023-05-31,Nifty200 Alpha 30,14451.1
+2023-05-31,Nifty Midcap150 Momentum 50,34866.66
+2023-05-31,Nifty Smallcap250 Quality 50,16651.8
+2023-05-31,Nifty 50 Arbitrage,2152.83
+2023-06-30,Nifty 50,19189.05
+2023-06-30,Nifty 500,16430.0
+2023-06-30,Nifty50 Dividend Points,86.29
+2023-06-30,Nifty Dividend Opportunities 50,4270.0
+2023-06-30,Nifty Low Volatility 50,17622.42
+2023-06-30,Nifty Alpha 50,31290.15
+2023-06-30,Nifty50 Value 20,9861.45
+2023-06-30,NIFTY100 Quality 30,4319.7
+2023-06-30,Nifty 50 Futures TR Index,20570.27
+2023-06-30,Nifty Smallcap 250,10544.2
+2023-06-30,Nifty Midcap 150,13401.45
+2023-06-30,NIFTY100 Alpha 30,11877.49
+2023-06-30,NIFTY500 Value 50,7794.73
+2023-06-30,Nifty100 Low Volatility 30,14531.2
+2023-06-30,NIFTY Alpha Low-Volatility 30,19040.95
+2023-06-30,NIFTY Quality Low-Volatility 30,13440.23
+2023-06-30,NIFTY Alpha Quality Low-Volatility 30,15708.7
+2023-06-30,NIFTY Alpha Quality Value Low-Volatility 30,13207.13
+2023-06-30,NIFTY200 Quality 30,15648.8
+2023-06-30,NIFTY Midcap150 Quality 50,17420.2
+2023-06-30,Nifty200 Momentum 30,21312.9
+2023-06-30,Nifty200 Alpha 30,15489.39
+2023-06-30,Nifty Midcap150 Momentum 50,36327.13
+2023-06-30,Nifty Smallcap250 Quality 50,17546.3
+2023-06-30,Nifty 50 Futures Index,5803.2
+2023-06-30,Nifty 50 Arbitrage,2168.22
+2023-07-31,Nifty 50,19753.8
+2023-07-31,Nifty 500,17059.0
+2023-07-31,Nifty50 Dividend Points,103.27
+2023-07-31,Nifty Dividend Opportunities 50,4445.9
+2023-07-31,Nifty Low Volatility 50,18363.11
+2023-07-31,Nifty Alpha 50,33995.7
+2023-07-31,Nifty50 Value 20,10121.6
+2023-07-31,NIFTY100 Quality 30,4368.55
+2023-07-31,Nifty 50 Futures Index,5940.06
+2023-07-31,Nifty 50 Futures TR Index,21181.06
+2023-07-31,Nifty Smallcap 250,11355.0
+2023-07-31,Nifty Midcap 150,14140.0
+2023-07-31,NIFTY100 Alpha 30,12158.16
+2023-07-31,NIFTY500 Value 50,8502.2
+2023-07-31,Nifty100 Low Volatility 30,15131.7
+2023-07-31,NIFTY Alpha Low-Volatility 30,19822.4
+2023-07-31,NIFTY Quality Low-Volatility 30,13846.23
+2023-07-31,NIFTY Alpha Quality Low-Volatility 30,16252.54
+2023-07-31,NIFTY Alpha Quality Value Low-Volatility 30,13822.95
+2023-07-31,NIFTY200 Quality 30,15980.5
+2023-07-31,NIFTY Midcap150 Quality 50,18155.85
+2023-07-31,Nifty200 Momentum 30,22275.85
+2023-07-31,Nifty200 Alpha 30,16432.44
+2023-07-31,Nifty Midcap150 Momentum 50,38726.36
+2023-07-31,Nifty Smallcap250 Quality 50,18725.66
+2023-07-31,Nifty 50 Arbitrage,2183.05
+2023-08-31,Nifty 50,19253.8
+2023-08-31,Nifty 500,16924.3
+2023-08-31,Nifty50 Dividend Points,148.23
+2023-08-31,Nifty Dividend Opportunities 50,4393.05
+2023-08-31,Nifty Low Volatility 50,18074.74
+2023-08-31,Nifty Alpha 50,34723.85
+2023-08-31,Nifty50 Value 20,10008.5
+2023-08-31,NIFTY100 Quality 30,4330.3
+2023-08-31,Nifty 50 Futures TR Index,20715.83
+2023-08-31,Nifty Smallcap 250,11931.2
+2023-08-31,Nifty Midcap 150,14693.85
+2023-08-31,NIFTY100 Alpha 30,11983.65
+2023-08-31,NIFTY500 Value 50,8385.8
+2023-08-31,Nifty100 Low Volatility 30,14793.6
+2023-08-31,NIFTY Alpha Low-Volatility 30,19223.65
+2023-08-31,NIFTY Quality Low-Volatility 30,13655.84
+2023-08-31,NIFTY Alpha Quality Low-Volatility 30,15831.73
+2023-08-31,NIFTY Alpha Quality Value Low-Volatility 30,13613.35
+2023-08-31,NIFTY200 Quality 30,15929.5
+2023-08-31,NIFTY Midcap150 Quality 50,18842.2
+2023-08-31,Nifty200 Momentum 30,22211.65
+2023-08-31,Nifty200 Alpha 30,16524.17
+2023-08-31,Nifty Midcap150 Momentum 50,40250.54
+2023-08-31,Nifty Smallcap250 Quality 50,19279.76
+2023-08-31,Nifty 50 Futures Index,5774.89
+2023-08-31,Nifty 50 Arbitrage,2196.74
+2023-09-29,Nifty 50,19638.3
+2023-09-29,Nifty 500,17292.6
+2023-09-29,Nifty50 Dividend Points,148.23
+2023-09-29,Nifty Dividend Opportunities 50,4602.05
+2023-09-29,Nifty Low Volatility 50,18396.83
+2023-09-29,Nifty Alpha 50,36496.65
+2023-09-29,Nifty50 Value 20,10394.8
+2023-09-29,NIFTY100 Quality 30,4432.85
+2023-09-29,NIFTY100 Alpha 30,12488.08
+2023-09-29,NIFTY500 Value 50,9179.96
+2023-09-29,Nifty100 Low Volatility 30,15035.05
+2023-09-29,NIFTY Alpha Low-Volatility 30,19909.05
+2023-09-29,NIFTY Quality Low-Volatility 30,13940.0
+2023-09-29,NIFTY Alpha Quality Low-Volatility 30,16302.19
+2023-09-29,NIFTY Alpha Quality Value Low-Volatility 30,14170.16
+2023-09-29,NIFTY200 Quality 30,16391.8
+2023-09-29,NIFTY Midcap150 Quality 50,18869.8
+2023-09-29,Nifty200 Momentum 30,23231.25
+2023-09-29,Nifty200 Alpha 30,17532.28
+2023-09-29,Nifty Midcap150 Momentum 50,42207.08
+2023-09-29,Nifty Smallcap250 Quality 50,19568.93
+2023-09-29,Nifty 50 Futures Index,5828.57
+2023-09-29,Nifty 50 Arbitrage,2215.49
+2023-09-29,Nifty 50 Futures TR Index,21025.84
+2023-09-29,Nifty Smallcap 250,12230.4
+2023-09-29,Nifty Midcap 150,15141.05
+2023-10-31,Nifty 50,19079.6
+2023-10-31,Nifty 500,16801.1
+2023-10-31,Nifty50 Dividend Points,168.29
+2023-10-31,Nifty Dividend Opportunities 50,4511.05
+2023-10-31,Nifty Low Volatility 50,18137.11
+2023-10-31,Nifty Alpha 50,35216.15
+2023-10-31,Nifty50 Value 20,10091.45
+2023-10-31,NIFTY100 Quality 30,4368.0
+2023-10-31,Nifty 50 Futures TR Index,20441.05
+2023-10-31,Nifty Smallcap 250,12023.75
+2023-10-31,Nifty Midcap 150,14566.3
+2023-10-31,NIFTY100 Alpha 30,12085.94
+2023-10-31,NIFTY500 Value 50,8882.4
+2023-10-31,Nifty100 Low Volatility 30,14894.1
+2023-10-31,NIFTY Alpha Low-Volatility 30,19613.25
+2023-10-31,NIFTY Quality Low-Volatility 30,13741.47
+2023-10-31,NIFTY Alpha Quality Low-Volatility 30,16135.01
+2023-10-31,NIFTY Alpha Quality Value Low-Volatility 30,14008.85
+2023-10-31,NIFTY200 Quality 30,16114.9
+2023-10-31,NIFTY Midcap150 Quality 50,18354.0
+2023-10-31,Nifty200 Momentum 30,22381.7
+2023-10-31,Nifty200 Alpha 30,16663.71
+2023-10-31,Nifty Midcap150 Momentum 50,40981.83
+2023-10-31,Nifty Smallcap250 Quality 50,19139.53
+2023-10-31,Nifty 50 Futures Index,5631.2
+2023-10-31,Nifty 50 Arbitrage,2229.2
+2023-11-30,Nifty 50,20133.15
+2023-11-30,Nifty 500,17987.95
+2023-11-30,Nifty50 Dividend Points,181.93
+2023-11-30,Nifty Dividend Opportunities 50,4902.7
+2023-11-30,Nifty Low Volatility 50,19425.73
+2023-11-30,Nifty Alpha 50,39097.85
+2023-11-30,Nifty50 Value 20,10733.9
+2023-11-30,NIFTY100 Quality 30,4673.4
+2023-11-30,Nifty Smallcap 250,13252.0
+2023-11-30,Nifty Midcap 150,15963.25
+2023-11-30,NIFTY100 Alpha 30,13368.51
+2023-11-30,NIFTY500 Value 50,9988.46
+2023-11-30,Nifty100 Low Volatility 30,15906.8
+2023-11-30,NIFTY Alpha Low-Volatility 30,21463.65
+2023-11-30,NIFTY Quality Low-Volatility 30,14619.85
+2023-11-30,NIFTY Alpha Quality Low-Volatility 30,17658.52
+2023-11-30,NIFTY Alpha Quality Value Low-Volatility 30,15475.87
+2023-11-30,NIFTY200 Quality 30,17185.2
+2023-11-30,NIFTY Midcap150 Quality 50,19423.75
+2023-11-30,Nifty200 Momentum 30,25061.65
+2023-11-30,Nifty200 Alpha 30,18973.16
+2023-11-30,Nifty 50 Futures Index,5922.23
+2023-11-30,Nifty 50 Arbitrage,2240.1
+2023-11-30,Nifty 50 Futures TR Index,21623.14
+2023-11-30,Nifty Midcap150 Momentum 50,45797.11
+2023-11-30,Nifty Smallcap250 Quality 50,21357.08
+2023-12-29,Nifty 50,21731.4
+2023-12-29,Nifty 500,19429.15
+2023-12-29,Nifty50 Dividend Points,181.93
+2023-12-29,Nifty Dividend Opportunities 50,5384.4
+2023-12-29,Nifty Low Volatility 50,20885.12
+2023-12-29,Nifty Alpha 50,42306.3
+2023-12-29,Nifty50 Value 20,11618.7
+2023-12-29,NIFTY100 Quality 30,5044.4
+2023-12-29,Nifty 50 Futures TR Index,23304.98
+2023-12-29,Nifty Smallcap 250,14041.3
+2023-12-29,Nifty Midcap 150,17077.05
+2023-12-29,NIFTY100 Alpha 30,14795.04
+2023-12-29,NIFTY500 Value 50,11364.37
+2023-12-29,Nifty100 Low Volatility 30,17272.3
+2023-12-29,NIFTY Alpha Low-Volatility 30,23373.2
+2023-12-29,NIFTY Quality Low-Volatility 30,15663.41
+2023-12-29,NIFTY Alpha Quality Low-Volatility 30,19202.05
+2023-12-29,NIFTY Alpha Quality Value Low-Volatility 30,16996.76
+2023-12-29,NIFTY200 Quality 30,18453.1
+2023-12-29,NIFTY Midcap150 Quality 50,20473.0
+2023-12-29,Nifty200 Momentum 30,27352.7
+2023-12-29,Nifty200 Alpha 30,20858.57
+2023-12-29,Nifty Midcap150 Momentum 50,48941.47
+2023-12-29,Nifty Smallcap250 Quality 50,23128.57
+2023-12-29,Nifty Smallcap250 Momentum Quality 100,41504.0
+2023-12-29,Nifty 50 Futures Index,6347.06
+2023-12-29,Nifty 50 Arbitrage,2254.41
+2024-01-31,Nifty 50,21725.7
+2024-01-31,Nifty 500,19802.1
+2024-01-31,Nifty50 Dividend Points,191.41
+2024-01-31,Nifty Dividend Opportunities 50,5654.7
+2024-01-31,Nifty Low Volatility 50,21319.36
+2024-01-31,Nifty Alpha 50,47075.2
+2024-01-31,Nifty50 Value 20,11972.4
+2024-01-31,NIFTY100 Quality 30,4997.2
+2024-01-31,Nifty 50 Futures Index,6282.91
+2024-01-31,Nifty 50 Futures TR Index,23218.88
+2024-01-31,Nifty Smallcap 250,15063.5
+2024-01-31,Nifty Midcap 150,17884.7
+2024-01-31,NIFTY100 Alpha 30,15560.22
+2024-01-31,NIFTY500 Value 50,12254.01
+2024-01-31,Nifty100 Low Volatility 30,17429.15
+2024-01-31,NIFTY Alpha Low-Volatility 30,24381.8
+2024-01-31,NIFTY Quality Low-Volatility 30,15694.74
+2024-01-31,NIFTY Alpha Quality Low-Volatility 30,19698.81
+2024-01-31,NIFTY Alpha Quality Value Low-Volatility 30,17912.92
+2024-01-31,NIFTY200 Quality 30,18503.25
+2024-01-31,NIFTY Midcap150 Quality 50,20853.05
+2024-01-31,Nifty200 Momentum 30,29048.5
+2024-01-31,Nifty200 Alpha 30,22002.95
+2024-01-31,Nifty Midcap150 Momentum 50,52673.45
+2024-01-31,Nifty Smallcap250 Quality 50,24295.57
+2024-01-31,Nifty Smallcap250 Momentum Quality 100,44635.71
+2024-01-31,Nifty 50 Arbitrage,2273.58
+2024-02-29,Nifty 50,21982.8
+2024-02-29,Nifty 500,20090.05
+2024-02-29,Nifty50 Dividend Points,220.31
+2024-02-29,Nifty Dividend Opportunities 50,5766.05
+2024-02-29,Nifty Low Volatility 50,21844.81
+2024-02-29,Nifty Alpha 50,46491.55
+2024-02-29,Nifty50 Value 20,12284.55
+2024-02-29,NIFTY100 Quality 30,5088.9
+2024-02-29,Nifty 50 Futures TR Index,23560.49
+2024-02-29,Nifty Smallcap 250,14965.05
+2024-02-29,Nifty Midcap 150,17831.1
+2024-02-29,NIFTY100 Alpha 30,16692.44
+2024-02-29,NIFTY500 Value 50,12625.95
+2024-02-29,Nifty100 Low Volatility 30,17992.75
+2024-02-29,NIFTY Alpha Low-Volatility 30,25557.6
+2024-02-29,NIFTY Quality Low-Volatility 30,16078.71
+2024-02-29,NIFTY Alpha Quality Low-Volatility 30,20533.24
+2024-02-29,NIFTY Alpha Quality Value Low-Volatility 30,18254.2
+2024-02-29,NIFTY200 Quality 30,18668.55
+2024-02-29,NIFTY Midcap150 Quality 50,20651.3
+2024-02-29,Nifty200 Momentum 30,29990.8
+2024-02-29,Nifty200 Alpha 30,22751.15
+2024-02-29,Nifty Midcap150 Momentum 50,52443.0
+2024-02-29,Nifty Smallcap250 Quality 50,23913.59
+2024-02-29,Nifty Smallcap250 Momentum Quality 100,44313.2
+2024-02-29,Nifty MidSmallcap400 Momentum Quality 100,43433.42
+2024-02-29,Nifty 50 Futures Index,6339.17
+2024-02-29,Nifty 50 Arbitrage,2285.05
+2024-03-28,Nifty 50,22326.9
+2024-03-28,Nifty 500,20255.15
+2024-03-28,Nifty50 Dividend Points,220.59
+2024-03-28,Nifty Dividend Opportunities 50,5719.85
+2024-03-28,Nifty Low Volatility 50,21963.09
+2024-03-28,Nifty Alpha 50,47200.3
+2024-03-28,Nifty50 Value 20,12211.75
+2024-03-28,NIFTY100 Quality 30,5112.25
+2024-03-28,Nifty 50 Futures Index,6385.3
+2024-03-28,Nifty 50 Futures TR Index,23863.37
+2024-03-28,Nifty Smallcap 250,14330.5
+2024-03-28,Nifty Midcap 150,17766.0
+2024-03-28,NIFTY100 Alpha 30,17378.17
+2024-03-28,NIFTY500 Value 50,12693.2
+2024-03-28,Nifty100 Low Volatility 30,18143.9
+2024-03-28,NIFTY Alpha Low-Volatility 30,26248.05
+2024-03-28,NIFTY Quality Low-Volatility 30,16202.79
+2024-03-28,NIFTY Alpha Quality Low-Volatility 30,21047.91
+2024-03-28,NIFTY Alpha Quality Value Low-Volatility 30,18329.04
+2024-03-28,NIFTY200 Quality 30,18598.05
+2024-03-28,NIFTY Midcap150 Quality 50,20261.85
+2024-03-28,Nifty200 Momentum 30,30781.15
+2024-03-28,Nifty200 Alpha 30,23238.6
+2024-03-28,Nifty Midcap150 Momentum 50,53214.0
+2024-03-28,Nifty Smallcap250 Quality 50,22958.69
+2024-03-28,Nifty Smallcap250 Momentum Quality 100,42767.46
+2024-03-28,Nifty MidSmallcap400 Momentum Quality 100,43604.09
+2024-03-28,Nifty 50 Arbitrage,2300.84
+2024-04-30,Nifty 50,22604.85
+2024-04-30,Nifty 500,20997.2
+2024-04-30,Nifty50 Dividend Points,0.0
+2024-04-30,Nifty Dividend Opportunities 50,5909.35
+2024-04-30,Nifty Low Volatility 50,22262.48
+2024-04-30,Nifty Alpha 50,50494.7
+2024-04-30,Nifty50 Value 20,12414.35
+2024-04-30,NIFTY100 Quality 30,5189.3
+2024-04-30,Nifty 50 Futures Index,6417.88
+2024-04-30,Nifty 50 Futures TR Index,24139.97
+2024-04-30,Nifty Smallcap 250,15833.4
+2024-04-30,Nifty Midcap 150,18893.0
+2024-04-30,NIFTY100 Alpha 30,18311.6
+2024-04-30,NIFTY500 Value 50,14047.15
+2024-04-30,Nifty100 Low Volatility 30,17882.95
+2024-04-30,NIFTY Alpha Low-Volatility 30,26503.75
+2024-04-30,NIFTY Quality Low-Volatility 30,16092.85
+2024-04-30,NIFTY Alpha Quality Low-Volatility 30,21218.64
+2024-04-30,NIFTY Alpha Quality Value Low-Volatility 30,18896.81
+2024-04-30,NIFTY200 Quality 30,18755.95
+2024-04-30,NIFTY Midcap150 Quality 50,21370.55
+2024-04-30,Nifty200 Momentum 30,32577.95
+2024-04-30,Nifty200 Alpha 30,24538.4
+2024-04-30,Nifty Midcap150 Momentum 50,57300.95
+2024-04-30,Nifty Smallcap250 Quality 50,25169.47
+2024-04-30,Nifty Smallcap250 Momentum Quality 100,47398.32
+2024-04-30,Nifty MidSmallcap400 Momentum Quality 100,46866.62
+2024-04-30,Nifty 50 Arbitrage,2314.12
+2024-05-31,Nifty 50,22530.7
+2024-05-31,Nifty 500,21103.3
+2024-05-31,Nifty50 Dividend Points,79.76
+2024-05-31,Nifty Dividend Opportunities 50,5944.45
+2024-05-31,Nifty Low Volatility 50,22093.62
+2024-05-31,Nifty Alpha 50,53190.65
+2024-05-31,Nifty50 Value 20,12287.1
+2024-05-31,NIFTY100 Quality 30,5352.0
+2024-05-31,Nifty 50 Futures Index,6380.49
+2024-05-31,Nifty 50 Futures TR Index,24143.77
+2024-05-31,Nifty Smallcap 250,15626.65
+2024-05-31,Nifty Midcap 150,19308.75
+2024-05-31,NIFTY100 Alpha 30,19201.44
+2024-05-31,NIFTY500 Value 50,14192.83
+2024-05-31,Nifty100 Low Volatility 30,17865.5
+2024-05-31,NIFTY Alpha Low-Volatility 30,26493.95
+2024-05-31,NIFTY Quality Low-Volatility 30,16232.94
+2024-05-31,NIFTY Alpha Quality Low-Volatility 30,22100.7
+2024-05-31,NIFTY Alpha Quality Value Low-Volatility 30,19568.02
+2024-05-31,NIFTY200 Quality 30,19451.0
+2024-05-31,NIFTY Midcap150 Quality 50,22516.35
+2024-05-31,Nifty200 Momentum 30,34162.8
+2024-05-31,Nifty200 Alpha 30,25716.65
+2024-05-31,Nifty Midcap150 Momentum 50,59932.25
+2024-05-31,Nifty Smallcap250 Quality 50,24642.25
+2024-05-31,Nifty Smallcap250 Momentum Quality 100,46438.22
+2024-05-31,Nifty MidSmallcap400 Momentum Quality 100,48416.58
+2024-05-31,Nifty 50 Arbitrage,2329.16
+2024-06-28,Nifty 50,24010.6
+2024-06-28,Nifty 500,22559.7
+2024-06-28,Nifty50 Dividend Points,122.96
+2024-06-28,Nifty Dividend Opportunities 50,6246.05
+2024-06-28,Nifty Low Volatility 50,23710.09
+2024-06-28,Nifty Alpha 50,56314.8
+2024-06-28,Nifty50 Value 20,13047.75
+2024-06-28,NIFTY100 Quality 30,5642.25
+2024-06-28,Nifty 50 Futures Index,6755.35
+2024-06-28,Nifty 50 Futures TR Index,25700.9
+2024-06-28,Nifty Smallcap 250,17111.05
+2024-06-28,Nifty Midcap 150,20831.95
+2024-06-28,NIFTY100 Alpha 30,19815.15
+2024-06-28,NIFTY500 Value 50,14734.18
+2024-06-28,Nifty100 Low Volatility 30,19077.45
+2024-06-28,NIFTY Alpha Low-Volatility 30,28040.3
+2024-06-28,NIFTY Quality Low-Volatility 30,17190.01
+2024-06-28,NIFTY Alpha Quality Low-Volatility 30,23391.15
+2024-06-28,NIFTY Alpha Quality Value Low-Volatility 30,20647.43
+2024-06-28,NIFTY200 Quality 30,20682.5
+2024-06-28,NIFTY Midcap150 Quality 50,24425.8
+2024-06-28,Nifty200 Momentum 30,35298.95
+2024-06-28,Nifty200 Alpha 30,27316.75
+2024-06-28,Nifty Midcap150 Momentum 50,62756.05
+2024-06-28,Nifty Smallcap250 Quality 50,27652.01
+2024-06-28,Nifty Smallcap250 Momentum Quality 100,50989.02
+2024-06-28,Nifty MidSmallcap400 Momentum Quality 100,51948.14
+2024-06-28,Nifty500 Momentum 50,60871.18
+2024-06-28,Nifty200 Value 30,13443.75
+2024-06-28,Nifty 50 Arbitrage,2342.78
+2024-07-31,Nifty 50,24951.15
+2024-07-31,Nifty 500,23530.8
+2024-07-31,Nifty50 Dividend Points,141.64
+2024-07-31,Nifty Dividend Opportunities 50,6828.3
+2024-07-31,Nifty Low Volatility 50,25190.86
+2024-07-31,Nifty Alpha 50,60090.65
+2024-07-31,Nifty50 Value 20,14153.45
+2024-07-31,NIFTY100 Quality 30,6000.45
+2024-07-31,Nifty 50 Futures Index,6974.0
+2024-07-31,Nifty 50 Arbitrage,2355.46
+2024-07-31,Nifty 50 Futures TR Index,26703.27
+2024-07-31,Nifty Smallcap 250,17948.0
+2024-07-31,Nifty Midcap 150,21860.95
+2024-07-31,NIFTY100 Alpha 30,21200.25
+2024-07-31,NIFTY500 Value 50,15616.3
+2024-07-31,Nifty100 Low Volatility 30,20211.65
+2024-07-31,NIFTY Alpha Low-Volatility 30,29850.1
+2024-07-31,NIFTY Quality Low-Volatility 30,18361.79
+2024-07-31,NIFTY Alpha Quality Low-Volatility 30,24885.65
+2024-07-31,NIFTY Alpha Quality Value Low-Volatility 30,22326.74
+2024-07-31,NIFTY200 Quality 30,22273.0
+2024-07-31,NIFTY Midcap150 Quality 50,25472.75
+2024-07-31,Nifty200 Momentum 30,37012.75
+2024-07-31,Nifty200 Alpha 30,29076.5
+2024-07-31,Nifty Midcap150 Momentum 50,65642.75
+2024-07-31,Nifty Smallcap250 Quality 50,29453.76
+2024-07-31,Nifty Smallcap250 Momentum Quality 100,53910.54
+2024-07-31,Nifty MidSmallcap400 Momentum Quality 100,54942.34
+2024-07-31,Nifty500 Momentum 50,63883.19
+2024-07-31,Nifty200 Value 30,14325.58
+2024-08-30,Nifty 50,25235.9
+2024-08-30,Nifty 500,23734.55
+2024-08-30,Nifty50 Dividend Points,194.25
+2024-08-30,Nifty Dividend Opportunities 50,6899.35
+2024-08-30,Nifty Low Volatility 50,25625.86
+2024-08-30,Nifty Alpha 50,60274.95
+2024-08-30,Nifty50 Value 20,14348.25
+2024-08-30,NIFTY100 Quality 30,6103.7
+2024-08-30,Nifty 50 Futures Index,7043.16
+2024-08-30,Nifty 50 Arbitrage,2365.02
+2024-08-30,Nifty 50 Futures TR Index,27125.37
+2024-08-30,Nifty Smallcap 250,18170.25
+2024-08-30,Nifty Midcap 150,21925.45
+2024-08-30,NIFTY100 Alpha 30,21245.13
+2024-08-30,NIFTY500 Value 50,15431.09
+2024-08-30,Nifty100 Low Volatility 30,20666.9
+2024-08-30,NIFTY Alpha Low-Volatility 30,30322.5
+2024-08-30,NIFTY Quality Low-Volatility 30,18714.14
+2024-08-30,NIFTY Alpha Quality Low-Volatility 30,25059.21
+2024-08-30,NIFTY Alpha Quality Value Low-Volatility 30,22518.63
+2024-08-30,NIFTY200 Quality 30,22807.2
+2024-08-30,NIFTY Midcap150 Quality 50,25515.65
+2024-08-30,Nifty200 Momentum 30,37102.65
+2024-08-30,Nifty200 Alpha 30,29397.0
+2024-08-30,Nifty Midcap150 Momentum 50,66418.0
+2024-08-30,Nifty Smallcap250 Quality 50,30633.07
+2024-08-30,Nifty Smallcap250 Momentum Quality 100,53539.73
+2024-08-30,Nifty MidSmallcap400 Momentum Quality 100,54826.74
+2024-08-30,Nifty500 Momentum 50,63156.93
+2024-08-30,Nifty200 Value 30,14225.24
+2024-09-30,Nifty 50,25810.85
+2024-09-30,Nifty 500,24245.2
+2024-09-30,Nifty50 Dividend Points,194.25
+2024-09-30,Nifty Dividend Opportunities 50,6931.8
+2024-09-30,Nifty Low Volatility 50,26377.43
+2024-09-30,Nifty Alpha 50,60409.8
+2024-09-30,Nifty50 Value 20,14431.6
+2024-09-30,NIFTY100 Quality 30,6267.7
+2024-09-30,Nifty Smallcap 250,18410.7
+2024-09-30,Nifty Midcap 150,22311.95
+2024-09-30,NIFTY100 Alpha 30,21077.37
+2024-09-30,NIFTY500 Value 50,15537.35
+2024-09-30,Nifty100 Low Volatility 30,21433.4
+2024-09-30,NIFTY Alpha Low-Volatility 30,31123.3
+2024-09-30,NIFTY Quality Low-Volatility 30,19389.59
+2024-09-30,NIFTY Alpha Quality Low-Volatility 30,25758.09
+2024-09-30,NIFTY Alpha Quality Value Low-Volatility 30,22716.73
+2024-09-30,NIFTY200 Quality 30,23336.15
+2024-09-30,NIFTY Midcap150 Quality 50,25920.5
+2024-09-30,Nifty200 Momentum 30,37588.9
+2024-09-30,Nifty200 Alpha 30,28784.65
+2024-09-30,Nifty Midcap150 Momentum 50,67046.95
+2024-09-30,Nifty Smallcap250 Quality 50,30601.31
+2024-09-30,Nifty Smallcap250 Momentum Quality 100,53129.67
+2024-09-30,Nifty MidSmallcap400 Momentum Quality 100,54519.17
+2024-09-30,Nifty500 Momentum 50,63905.8
+2024-09-30,Nifty200 Value 30,14421.6
+2024-09-30,Nifty500 Multicap Momentum Quality 50,48866.13
+2024-09-30,Nifty 50 Futures Index,7181.16
+2024-09-30,Nifty 50 Arbitrage,2372.64
+2024-09-30,Nifty 50 Futures TR Index,27824.36
+2024-10-31,Nifty 50,24205.35
+2024-10-31,Nifty 500,22689.35
+2024-10-31,Nifty50 Dividend Points,220.94
+2024-10-31,Nifty Dividend Opportunities 50,6434.05
+2024-10-31,Nifty Low Volatility 50,24347.06
+2024-10-31,Nifty Alpha 50,56150.2
+2024-10-31,Nifty50 Value 20,13625.25
+2024-10-31,NIFTY100 Quality 30,5729.8
+2024-10-31,Nifty 50 Futures Index,6697.05
+2024-10-31,Nifty 50 Arbitrage,2389.32
+2024-10-31,Nifty 50 Futures TR Index,26105.75
+2024-10-31,Nifty Smallcap 250,17751.2
+2024-10-31,Nifty Midcap 150,20876.7
+2024-10-31,Nifty Midcap150 Momentum 50,63043.1
+2024-10-31,NIFTY100 Alpha 30,19030.02
+2024-10-31,NIFTY500 Value 50,14363.78
+2024-10-31,Nifty100 Low Volatility 30,19705.8
+2024-10-31,NIFTY Alpha Low-Volatility 30,28483.85
+2024-10-31,NIFTY Quality Low-Volatility 30,17519.91
+2024-10-31,NIFTY Alpha Quality Low-Volatility 30,23331.34
+2024-10-31,NIFTY Alpha Quality Value Low-Volatility 30,20949.11
+2024-10-31,NIFTY200 Quality 30,21303.7
+2024-10-31,NIFTY Midcap150 Quality 50,24618.35
+2024-10-31,Nifty200 Momentum 30,34516.1
+2024-10-31,Nifty200 Alpha 30,26208.05
+2024-10-31,Nifty Smallcap250 Quality 50,29637.5
+2024-10-31,Nifty Smallcap250 Momentum Quality 100,51122.9
+2024-10-31,Nifty MidSmallcap400 Momentum Quality 100,51377.65
+2024-10-31,Nifty500 Momentum 50,59197.4
+2024-10-31,Nifty200 Value 30,13111.49
+2024-10-31,Nifty500 Multicap Momentum Quality 50,45591.79
+2024-11-29,Nifty 50,24131.1
+2024-11-29,Nifty 500,22687.0
+2024-11-29,Nifty50 Dividend Points,233.03
+2024-11-29,Nifty Dividend Opportunities 50,6465.65
+2024-11-29,Nifty Low Volatility 50,24008.85
+2024-11-29,Nifty Alpha 50,56108.85
+2024-11-29,Nifty50 Value 20,13694.1
+2024-11-29,NIFTY100 Quality 30,5716.1
+2024-11-29,NIFTY Midcap150 Quality 50,24513.2
+2024-11-29,Nifty200 Momentum 30,34248.85
+2024-11-29,Nifty200 Alpha 30,26319.5
+2024-11-29,Nifty Smallcap250 Quality 50,29526.39
+2024-11-29,Nifty Smallcap250 Momentum Quality 100,50933.6
+2024-11-29,Nifty MidSmallcap400 Momentum Quality 100,51690.65
+2024-11-29,Nifty500 Momentum 50,59207.35
+2024-11-29,Nifty200 Value 30,12981.63
+2024-11-29,Nifty500 Multicap Momentum Quality 50,46312.79
+2024-11-29,Nifty 50 Futures Index,6630.33
+2024-11-29,Nifty 50 Arbitrage,2407.79
+2024-11-29,Nifty 50 Futures TR Index,25991.66
+2024-11-29,Nifty Smallcap 250,17716.45
+2024-11-29,Nifty Midcap 150,20906.65
+2024-11-29,Nifty Midcap150 Momentum 50,63774.0
+2024-11-29,NIFTY100 Alpha 30,18963.65
+2024-11-29,NIFTY500 Value 50,14251.85
+2024-11-29,Nifty100 Low Volatility 30,19336.4
+2024-11-29,NIFTY Alpha Low-Volatility 30,27792.35
+2024-11-29,NIFTY Quality Low-Volatility 30,17252.74
+2024-11-29,NIFTY Alpha Quality Low-Volatility 30,23231.32
+2024-11-29,NIFTY Alpha Quality Value Low-Volatility 30,20870.76
+2024-11-29,NIFTY200 Quality 30,21263.25
+2024-12-31,Nifty 50,23644.8
+2024-12-31,Nifty 500,22375.4
+2024-12-31,Nifty50 Dividend Points,233.03
+2024-12-31,Nifty Dividend Opportunities 50,6280.75
+2024-12-31,Nifty Low Volatility 50,23621.15
+2024-12-31,Nifty Alpha 50,56293.05
+2024-12-31,Nifty50 Value 20,13435.0
+2024-12-31,NIFTY100 Quality 30,5542.7
+2024-12-31,Nifty500 Multicap Momentum Quality 50,45089.85
+2024-12-31,Nifty500 Quality 50,19589.67
+2024-12-31,Nifty500 Low Volatility 50,20017.37
+2024-12-31,NIFTY500 Value 50,13481.1
+2024-12-31,Nifty 50 Futures Index,6447.81
+2024-12-31,Nifty 50 Arbitrage,2424.02
+2024-12-31,Nifty 50 Futures TR Index,25434.36
+2024-12-31,Nifty Smallcap 250,17752.25
+2024-12-31,Nifty Midcap 150,21141.2
+2024-12-31,Nifty Smallcap250 Quality 50,29159.15
+2024-12-31,NIFTY100 Alpha 30,18445.1
+2024-12-31,Nifty100 Low Volatility 30,19187.85
+2024-12-31,NIFTY Alpha Low-Volatility 30,27282.0
+2024-12-31,NIFTY Quality Low-Volatility 30,16868.65
+2024-12-31,NIFTY Alpha Quality Low-Volatility 30,22700.1
+2024-12-31,NIFTY Alpha Quality Value Low-Volatility 30,20379.55
+2024-12-31,NIFTY200 Quality 30,20799.2
+2024-12-31,NIFTY Midcap150 Quality 50,24416.8
+2024-12-31,Nifty200 Momentum 30,32825.0
+2024-12-31,Nifty200 Alpha 30,26392.2
+2024-12-31,Nifty Midcap150 Momentum 50,64397.0
+2024-12-31,Nifty Smallcap250 Momentum Quality 100,50124.1
+2024-12-31,Nifty MidSmallcap400 Momentum Quality 100,51384.65
+2024-12-31,Nifty500 Momentum 50,57213.25
+2024-12-31,Nifty200 Value 30,12416.15
+2025-01-31,Nifty 50,23508.4
+2025-01-31,Nifty 500,21580.9
+2025-01-31,Nifty50 Dividend Points,262.97
+2025-01-31,Nifty Dividend Opportunities 50,6148.15
+2025-01-31,Nifty Low Volatility 50,23796.4
+2025-01-31,Nifty Alpha 50,49962.65
+2025-01-31,Nifty50 Value 20,13221.8
+2025-01-31,NIFTY100 Quality 30,5525.95
+2025-01-31,Nifty500 Quality 50,18089.08
+2025-01-31,Nifty500 Low Volatility 50,20264.33
+2025-01-31,NIFTY500 Value 50,13182.25
+2025-01-31,NIFTY100 Alpha 30,17112.95
+2025-01-31,Nifty 50 Futures Index,6358.94
+2025-01-31,Nifty 50 Arbitrage,2445.13
+2025-01-31,Nifty 50 Futures TR Index,25236.09
+2025-01-31,Nifty Smallcap 250,15851.05
+2025-01-31,Nifty Midcap 150,19850.95
+2025-01-31,Nifty Smallcap250 Momentum Quality 100,43647.0
+2025-01-31,Nifty100 Low Volatility 30,19283.3
+2025-01-31,NIFTY Alpha Low-Volatility 30,26115.2
+2025-01-31,NIFTY Quality Low-Volatility 30,16910.1
+2025-01-31,NIFTY Alpha Quality Low-Volatility 30,21946.95
+2025-01-31,NIFTY Alpha Quality Value Low-Volatility 30,19961.4
+2025-01-31,NIFTY200 Quality 30,20475.05
+2025-01-31,NIFTY Midcap150 Quality 50,23091.0
+2025-01-31,Nifty200 Momentum 30,29528.55
+2025-01-31,Nifty200 Alpha 30,23395.4
+2025-01-31,Nifty Midcap150 Momentum 50,57144.4
+2025-01-31,Nifty Smallcap250 Quality 50,25485.75
+2025-01-31,Nifty MidSmallcap400 Momentum Quality 100,46196.95
+2025-01-31,Nifty500 Momentum 50,49736.6
+2025-01-31,Nifty200 Value 30,12022.55
+2025-01-31,Nifty500 Multicap Momentum Quality 50,40371.15
+2025-02-28,Nifty 50,22124.7
+2025-02-28,Nifty 500,19880.9
+2025-02-28,Nifty50 Dividend Points,287.91
+2025-02-28,Nifty Dividend Opportunities 50,5496.2
+2025-02-28,Nifty Low Volatility 50,22217.3
+2025-02-28,Nifty Alpha 50,42264.05
+2025-02-28,Nifty50 Value 20,11966.0
+2025-02-28,NIFTY100 Quality 30,4986.95
+2025-02-28,Nifty500 Quality 50,16002.41
+2025-02-28,Nifty500 Low Volatility 50,19084.0
+2025-02-28,NIFTY500 Value 50,12010.65
+2025-02-28,NIFTY100 Alpha 30,15263.95
+2025-02-28,Nifty 50 Futures Index,5961.97
+2025-02-28,Nifty 50 Arbitrage,2456.96
+2025-02-28,Nifty 50 Futures TR Index,23788.89
+2025-02-28,Nifty Smallcap 250,13844.55
+2025-02-28,Nifty Midcap 150,17750.55
+2025-02-28,Nifty MidSmallcap400 Momentum Quality 100,40874.3
+2025-02-28,NIFTY Alpha Low-Volatility 30,23657.0
+2025-02-28,Nifty100 Low Volatility 30,17890.7
+2025-02-28,NIFTY Quality Low-Volatility 30,15493.7
+2025-02-28,NIFTY Alpha Quality Low-Volatility 30,19676.4
+2025-02-28,NIFTY Alpha Quality Value Low-Volatility 30,18077.45
+2025-02-28,NIFTY200 Quality 30,18158.8
+2025-02-28,NIFTY Midcap150 Quality 50,20477.95
+2025-02-28,Nifty200 Momentum 30,26676.7
+2025-02-28,Nifty200 Alpha 30,20593.0
+2025-02-28,Nifty Midcap150 Momentum 50,50836.35
+2025-02-28,Nifty Smallcap250 Quality 50,22539.55
+2025-02-28,Nifty Smallcap250 Momentum Quality 100,38666.5
+2025-02-28,Nifty500 Momentum 50,44884.85
+2025-02-28,Nifty200 Value 30,11022.55
+2025-02-28,Nifty500 Multicap Momentum Quality 50,35152.95
+2025-03-28,Nifty 50,23519.35
+2025-03-28,Nifty 500,21339.55
+2025-03-28,Nifty50 Dividend Points,0.0
+2025-03-28,Nifty Dividend Opportunities 50,5844.6
+2025-03-28,Nifty Low Volatility 50,23559.75
+2025-03-28,Nifty Alpha 50,46004.55
+2025-03-28,Nifty50 Value 20,12505.8
+2025-03-28,NIFTY100 Quality 30,5229.8
+2025-03-28,Nifty500 Momentum 50,47724.3
+2025-03-28,Nifty200 Value 30,12398.7
+2025-03-28,Nifty500 Multicap Momentum Quality 50,38217.3
+2025-03-28,Nifty500 Quality 50,17428.5
+2025-03-28,Nifty500 Low Volatility 50,20057.9
+2025-03-28,NIFTY500 Value 50,13302.85
+2025-03-28,NIFTY100 Alpha 30,16668.15
+2025-03-28,Nifty 50 Futures Index,6282.16
+2025-03-28,Nifty 50 Arbitrage,2476.81
+2025-03-28,Nifty 50 Futures TR Index,25202.49
+2025-03-28,Nifty Smallcap 250,15104.05
+2025-03-28,Nifty Midcap 150,19120.35
+2025-03-28,Nifty MidSmallcap400 Momentum Quality 100,44180.65
+2025-03-28,NIFTY Alpha Low-Volatility 30,25142.6
+2025-03-28,Nifty100 Low Volatility 30,18798.85
+2025-03-28,NIFTY Quality Low-Volatility 30,16205.05
+2025-03-28,NIFTY Alpha Quality Low-Volatility 30,20801.45
+2025-03-28,NIFTY Alpha Quality Value Low-Volatility 30,19091.2
+2025-03-28,NIFTY200 Quality 30,19187.1
+2025-03-28,NIFTY Midcap150 Quality 50,22004.05
+2025-03-28,Nifty200 Momentum 30,28166.9
+2025-03-28,Nifty200 Alpha 30,22367.15
+2025-03-28,Nifty Midcap150 Momentum 50,55578.0
+2025-03-28,Nifty Smallcap250 Quality 50,24133.35
+2025-03-28,Nifty Smallcap250 Momentum Quality 100,42183.85
+2025-04-30,Nifty 50,24334.2
+2025-04-30,Nifty 500,22030.05
+2025-04-30,Nifty50 Dividend Points,4.22
+2025-04-30,Nifty Dividend Opportunities 50,5880.15
+2025-04-30,Nifty Low Volatility 50,24615.7
+2025-04-30,Nifty Alpha 50,47670.8
+2025-04-30,Nifty50 Value 20,12615.05
+2025-04-30,NIFTY100 Quality 30,5384.3
+2025-04-30,Nifty500 Multicap Momentum Quality 50,39327.35
+2025-04-30,Nifty500 Quality 50,17847.6
+2025-04-30,Nifty500 Low Volatility 50,20844.3
+2025-04-30,NIFTY500 Value 50,13437.85
+2025-04-30,NIFTY100 Alpha 30,17070.1
+2025-04-30,Nifty 50 Futures Index,6456.33
+2025-04-30,Nifty 50 Arbitrage,2492.5
+2025-04-30,Nifty 50 Futures TR Index,26058.19
+2025-04-30,Nifty Smallcap 250,15359.45
+2025-04-30,Nifty Midcap 150,19873.15
+2025-04-30,Nifty500 Flexicap Quality 30,10341.82
+2025-04-30,NIFTY Alpha Low-Volatility 30,26230.0
+2025-04-30,Nifty100 Low Volatility 30,19474.85
+2025-04-30,NIFTY Quality Low-Volatility 30,16871.85
+2025-04-30,NIFTY Alpha Quality Low-Volatility 30,21608.25
+2025-04-30,NIFTY Alpha Quality Value Low-Volatility 30,19722.5
+2025-04-30,NIFTY200 Quality 30,19791.95
+2025-04-30,NIFTY Midcap150 Quality 50,22892.5
+2025-04-30,Nifty200 Momentum 30,29270.6
+2025-04-30,Nifty200 Alpha 30,23278.5
+2025-04-30,Nifty Midcap150 Momentum 50,57721.15
+2025-04-30,Nifty Smallcap250 Quality 50,24389.55
+2025-04-30,Nifty Smallcap250 Momentum Quality 100,42236.75
+2025-04-30,Nifty MidSmallcap400 Momentum Quality 100,45939.6
+2025-04-30,Nifty500 Momentum 50,49767.6
+2025-04-30,Nifty200 Value 30,12489.2
+2025-05-30,Nifty 50,24750.7
+2025-05-30,Nifty 500,22801.95
+2025-05-30,Nifty50 Dividend Points,55.81
+2025-05-30,Nifty Dividend Opportunities 50,5996.0
+2025-05-30,Nifty Low Volatility 50,24694.15
+2025-05-30,Nifty Alpha 50,51179.25
+2025-05-30,Nifty50 Value 20,12770.45
+2025-05-30,NIFTY100 Quality 30,5549.75
+2025-05-30,Nifty500 Flexicap Quality 30,10581.56
+2025-05-30,NIFTY Alpha Low-Volatility 30,26419.8
+2025-05-30,Nifty100 Low Volatility 30,19655.6
+2025-05-30,NIFTY Quality Low-Volatility 30,16948.05
+2025-05-30,NIFTY Alpha Quality Low-Volatility 30,22140.95
+2025-05-30,NIFTY Alpha Quality Value Low-Volatility 30,20255.15
+2025-05-30,NIFTY200 Quality 30,20532.1
+2025-05-30,NIFTY Midcap150 Quality 50,24346.2
+2025-05-30,Nifty200 Momentum 30,30506.1
+2025-05-30,Nifty200 Alpha 30,24333.45
+2025-05-30,Nifty Midcap150 Momentum 50,60946.05
+2025-05-30,Nifty Smallcap250 Quality 50,26961.25
+2025-05-30,Nifty Smallcap250 Momentum Quality 100,45828.85
+2025-05-30,Nifty MidSmallcap400 Momentum Quality 100,49415.35
+2025-05-30,Nifty500 Momentum 50,52456.95
+2025-05-30,Nifty200 Value 30,12803.55
+2025-05-30,Nifty500 Multicap Momentum Quality 50,42184.8
+2025-05-30,Nifty500 Quality 50,19365.5
+2025-05-30,Nifty500 Low Volatility 50,21277.15
+2025-05-30,NIFTY500 Value 50,13826.25
+2025-05-30,NIFTY100 Alpha 30,17677.7
+2025-05-30,Nifty 50 Futures Index,6549.82
+2025-05-30,Nifty 50 Arbitrage,2504.66
+2025-05-30,Nifty 50 Futures TR Index,26575.21
+2025-05-30,Nifty Smallcap 250,16833.05
+2025-05-30,Nifty Midcap 150,21125.55
+2025-06-30,Nifty 50,25517.05
+2025-06-30,Nifty 500,23617.2
+2025-06-30,Nifty50 Dividend Points,122.03
+2025-06-30,Nifty Dividend Opportunities 50,6132.55
+2025-06-30,Nifty Low Volatility 50,25380.55
+2025-06-30,Nifty Alpha 50,53900.45
+2025-06-30,Nifty50 Value 20,12961.45
+2025-06-30,NIFTY100 Quality 30,5666.5
+2025-06-30,Nifty Smallcap250 Quality 50,28179.45
+2025-06-30,Nifty Smallcap250 Momentum Quality 100,48564.4
+2025-06-30,Nifty MidSmallcap400 Momentum Quality 100,51291.3
+2025-06-30,Nifty500 Momentum 50,55332.85
+2025-06-30,Nifty200 Value 30,13310.75
+2025-06-30,Nifty500 Multicap Momentum Quality 50,43992.25
+2025-06-30,Nifty500 Quality 50,20140.25
+2025-06-30,Nifty500 Low Volatility 50,21953.4
+2025-06-30,NIFTY500 Value 50,14365.4
+2025-06-30,NIFTY100 Alpha 30,18698.55
+2025-06-30,Nifty 50 Futures Index,6721.66
+2025-06-30,Nifty 50 Arbitrage,2518.76
+2025-06-30,Nifty 50 Futures TR Index,27413.32
+2025-06-30,Nifty Smallcap 250,17797.8
+2025-06-30,Nifty Midcap 150,21988.65
+2025-06-30,Nifty500 Flexicap Quality 30,10898.07
+2025-06-30,NIFTY Alpha Low-Volatility 30,27188.9
+2025-06-30,Nifty100 Low Volatility 30,20165.75
+2025-06-30,NIFTY Quality Low-Volatility 30,17227.65
+2025-06-30,NIFTY Alpha Quality Low-Volatility 30,22540.0
+2025-06-30,NIFTY Alpha Quality Value Low-Volatility 30,20720.9
+2025-06-30,NIFTY200 Quality 30,21025.4
+2025-06-30,NIFTY Midcap150 Quality 50,25114.7
+2025-06-30,Nifty200 Momentum 30,31901.15
+2025-06-30,Nifty200 Alpha 30,25918.55
+2025-06-30,Nifty Midcap150 Momentum 50,63979.45
+2025-07-31,Nifty 50,24768.35
+2025-07-31,Nifty 500,22914.95
+2025-07-31,Nifty50 Dividend Points,164.45
+2025-07-31,Nifty Dividend Opportunities 50,5869.0
+2025-07-31,Nifty Low Volatility 50,24797.1
+2025-07-31,Nifty Alpha 50,52171.0
+2025-07-31,Nifty50 Value 20,12517.9
+2025-07-31,NIFTY100 Quality 30,5506.3
+2025-07-31,Nifty Smallcap 250,17144.25
+2025-07-31,Nifty Midcap 150,21361.3
+2025-07-31,Nifty100 Low Volatility 30,19986.45
+2025-07-31,NIFTY Quality Low-Volatility 30,16914.75
+2025-07-31,NIFTY Alpha Quality Low-Volatility 30,22093.25
+2025-07-31,NIFTY Alpha Quality Value Low-Volatility 30,20380.05
+2025-07-31,NIFTY200 Quality 30,20203.55
+2025-07-31,NIFTY Midcap150 Quality 50,24467.55
+2025-07-31,Nifty200 Momentum 30,30226.65
+2025-07-31,Nifty200 Alpha 30,24879.45
+2025-07-31,Nifty 50 Futures Index,6501.49
+2025-07-31,Nifty 50 Arbitrage,2531.62
+2025-07-31,Nifty 50 Futures TR Index,26650.6
+2025-07-31,Nifty Midcap150 Momentum 50,61231.2
+2025-07-31,Nifty Smallcap250 Quality 50,27070.45
+2025-07-31,Nifty Smallcap250 Momentum Quality 100,45711.0
+2025-07-31,Nifty MidSmallcap400 Momentum Quality 100,48578.7
+2025-07-31,Nifty500 Momentum 50,51947.8
+2025-07-31,Nifty200 Value 30,12814.7
+2025-07-31,Nifty500 Multicap Momentum Quality 50,41098.55
+2025-07-31,Nifty500 Quality 50,19118.7
+2025-07-31,Nifty500 Low Volatility 50,21399.4
+2025-07-31,NIFTY500 Value 50,13860.6
+2025-07-31,NIFTY100 Alpha 30,18130.45
+2025-07-31,NIFTY Alpha Low-Volatility 30,26423.8
+2025-07-31,Nifty500 Flexicap Quality 30,10356.44
+2025-08-29,Nifty 50,24426.85
+2025-08-29,Nifty 500,22462.95
+2025-08-29,Nifty50 Dividend Points,206.33
+2025-08-29,Nifty Dividend Opportunities 50,5814.3
+2025-08-29,Nifty Low Volatility 50,24793.0
+2025-08-29,Nifty Alpha 50,49066.25
+2025-08-29,Nifty50 Value 20,12489.8
+2025-08-29,NIFTY100 Quality 30,5581.0
+2025-08-29,Nifty Smallcap250 Momentum Quality 100,44043.75
+2025-08-29,Nifty MidSmallcap400 Momentum Quality 100,46704.0
+2025-08-29,Nifty500 Momentum 50,50200.35
+2025-08-29,Nifty200 Value 30,12405.55
+2025-08-29,Nifty500 Multicap Momentum Quality 50,39958.7
+2025-08-29,Nifty500 Quality 50,18516.2
+2025-08-29,Nifty500 Low Volatility 50,21702.25
+2025-08-29,NIFTY500 Value 50,13571.75
+2025-08-29,NIFTY100 Alpha 30,17947.0
+2025-08-29,NIFTY Alpha Low-Volatility 30,26119.4
+2025-08-29,Nifty500 Flexicap Quality 30,10308.71
+2025-08-29,Nifty Total Market Momentum Quality 50,41810.82
+2025-08-29,Nifty 50 Futures Index,6386.31
+2025-08-29,Nifty 50 Arbitrage,2545.49
+2025-08-29,Nifty 50 Futures TR Index,26303.17
+2025-08-29,Nifty Smallcap 250,16506.15
+2025-08-29,Nifty Midcap 150,20750.3
+2025-08-29,Nifty100 Low Volatility 30,20248.8
+2025-08-29,NIFTY Quality Low-Volatility 30,17138.95
+2025-08-29,NIFTY Alpha Quality Low-Volatility 30,22243.85
+2025-08-29,NIFTY Alpha Quality Value Low-Volatility 30,20625.95
+2025-08-29,NIFTY200 Quality 30,20377.05
+2025-08-29,NIFTY Midcap150 Quality 50,23646.2
+2025-08-29,Nifty200 Momentum 30,29637.3
+2025-08-29,Nifty200 Alpha 30,24381.25
+2025-08-29,Nifty Midcap150 Momentum 50,59410.45
+2025-08-29,Nifty Smallcap250 Quality 50,26144.65
+2025-09-30,Nifty 50,24611.1
+2025-09-30,Nifty 500,22734.1
+2025-09-30,Nifty50 Dividend Points,210.91
+2025-09-30,Nifty Dividend Opportunities 50,5915.5
+2025-09-30,Nifty Low Volatility 50,24555.3
+2025-09-30,Nifty Alpha 50,48722.95
+2025-09-30,Nifty50 Value 20,12472.75
+2025-09-30,NIFTY100 Quality 30,5567.55
+2025-09-30,Nifty Smallcap 250,16692.75
+2025-09-30,Nifty Midcap 150,21038.7
+2025-09-30,Nifty100 Low Volatility 30,19921.45
+2025-09-30,NIFTY Quality Low-Volatility 30,16974.3
+2025-09-30,NIFTY Alpha Quality Low-Volatility 30,22171.4
+2025-09-30,NIFTY Alpha Quality Value Low-Volatility 30,20531.15
+2025-09-30,NIFTY200 Quality 30,20338.8
+2025-09-30,NIFTY Midcap150 Quality 50,23602.85
+2025-09-30,Nifty200 Momentum 30,29844.65
+2025-09-30,Nifty200 Alpha 30,24068.0
+2025-09-30,Nifty Midcap150 Momentum 50,58708.5
+2025-09-30,Nifty Smallcap250 Quality 50,25830.55
+2025-09-30,Nifty Smallcap250 Momentum Quality 100,44464.55
+2025-09-30,Nifty MidSmallcap400 Momentum Quality 100,46707.9
+2025-09-30,Nifty500 Momentum 50,50575.35
+2025-09-30,Nifty200 Value 30,13283.9
+2025-09-30,Nifty500 Multicap Momentum Quality 50,40444.75
+2025-09-30,Nifty500 Quality 50,18697.65
+2025-09-30,Nifty500 Low Volatility 50,22000.6
+2025-09-30,NIFTY500 Value 50,14456.3
+2025-09-30,NIFTY100 Alpha 30,18032.95
+2025-09-30,NIFTY Alpha Low-Volatility 30,25952.95
+2025-09-30,Nifty500 Flexicap Quality 30,10189.27
+2025-09-30,Nifty Total Market Momentum Quality 50,41896.0
+2025-09-30,Nifty 50 Futures Index,6405.47
+2025-09-30,Nifty 50 Arbitrage,2559.38
+2025-09-30,Nifty 50 Futures TR Index,26520.08
+2025-10-31,Nifty 50,25722.1
+2025-10-31,Nifty 500,23710.4
+2025-10-31,Nifty50 Dividend Points,236.27
+2025-10-31,Nifty Dividend Opportunities 50,6161.35
+2025-10-31,Nifty Low Volatility 50,25391.45
+2025-10-31,Nifty Alpha 50,50867.3
+2025-10-31,Nifty50 Value 20,12943.8
+2025-10-31,NIFTY100 Quality 30,5732.2
+2025-10-31,Nifty Smallcap 250,17313.9
+2025-10-31,Nifty Midcap 150,22045.95
+2025-10-31,Nifty100 Low Volatility 30,20647.75
+2025-10-31,NIFTY Quality Low-Volatility 30,17384.8
+2025-10-31,NIFTY Alpha Quality Low-Volatility 30,22740.5
+2025-10-31,NIFTY Alpha Quality Value Low-Volatility 30,20972.5
+2025-10-31,NIFTY200 Quality 30,21091.25
+2025-10-31,NIFTY Midcap150 Quality 50,24195.0
+2025-10-31,Nifty200 Momentum 30,31443.35
+2025-10-31,Nifty200 Alpha 30,25279.65
+2025-10-31,Nifty Midcap150 Momentum 50,61909.0
+2025-10-31,Nifty Smallcap250 Quality 50,26635.2
+2025-10-31,Nifty Smallcap250 Momentum Quality 100,45939.45
+2025-10-31,Nifty MidSmallcap400 Momentum Quality 100,48725.95
+2025-10-31,Nifty500 Momentum 50,53479.65
+2025-10-31,Nifty200 Value 30,14141.15
+2025-10-31,Nifty500 Multicap Momentum Quality 50,42435.4
+2025-10-31,Nifty500 Quality 50,19422.9
+2025-10-31,Nifty500 Low Volatility 50,22661.45
+2025-10-31,NIFTY500 Value 50,15138.4
+2025-10-31,NIFTY100 Alpha 30,18546.55
+2025-10-31,NIFTY Alpha Low-Volatility 30,26793.4
+2025-10-31,Nifty500 Flexicap Quality 30,10699.3
+2025-10-31,Nifty Total Market Momentum Quality 50,43527.74
+2025-10-31,Nifty 50 Futures Index,6660.11
+2025-10-31,Nifty 50 Arbitrage,2574.2
+2025-10-31,Nifty 50 Futures TR Index,27713.74
+2025-11-28,Nifty 50,26202.95
+2025-11-28,Nifty 500,23933.2
+2025-11-28,Nifty50 Dividend Points,249.14
+2025-11-28,Nifty Dividend Opportunities 50,6250.3
+2025-11-28,Nifty Low Volatility 50,25678.0
+2025-11-28,Nifty Alpha 50,52105.25
+2025-11-28,Nifty50 Value 20,13129.15
+2025-11-28,NIFTY100 Quality 30,5830.45
+2025-11-28,Nifty Smallcap 250,16732.6
+2025-11-28,Nifty Midcap 150,22395.4
+2025-11-28,Nifty100 Low Volatility 30,21045.05
+2025-11-28,NIFTY Quality Low-Volatility 30,17715.85
+2025-11-28,NIFTY Alpha Quality Low-Volatility 30,22973.1
+2025-11-28,NIFTY Alpha Quality Value Low-Volatility 30,21381.85
+2025-11-28,NIFTY200 Quality 30,21332.4
+2025-11-28,NIFTY Midcap150 Quality 50,24296.8
+2025-11-28,Nifty200 Momentum 30,32145.85
+2025-11-28,Nifty200 Alpha 30,25904.95
+2025-11-28,Nifty Midcap150 Momentum 50,63596.6
+2025-11-28,Nifty Smallcap250 Quality 50,25855.8
+2025-11-28,Nifty Smallcap250 Momentum Quality 100,44637.8
+2025-11-28,Nifty MidSmallcap400 Momentum Quality 100,49231.6
+2025-11-28,Nifty500 Momentum 50,54778.55
+2025-11-28,Nifty200 Value 30,14112.2
+2025-11-28,Nifty500 Multicap Momentum Quality 50,42504.1
+2025-11-28,Nifty500 Quality 50,19168.45
+2025-11-28,Nifty500 Low Volatility 50,22942.05
+2025-11-28,NIFTY500 Value 50,14978.45
+2025-11-28,NIFTY100 Alpha 30,18461.55
+2025-11-28,NIFTY Alpha Low-Volatility 30,27009.2
+2025-11-28,Nifty500 Flexicap Quality 30,10779.7
+2025-11-28,Nifty Total Market Momentum Quality 50,43079.6
+2025-11-28,Nifty 50 Futures Index,6737.3
+2025-11-28,Nifty 50 Arbitrage,2589.73
+2025-11-28,Nifty 50 Futures TR Index,28162.51
+2025-12-31,Nifty 50,26129.6
+2025-12-31,Nifty 500,23871.55
+2025-12-31,Nifty50 Dividend Points,249.14
+2025-12-31,Nifty Dividend Opportunities 50,6385.25
+2025-12-31,Nifty Low Volatility 50,25703.45
+2025-12-31,Nifty Alpha 50,50309.15
+2025-12-31,Nifty50 Value 20,13275.55
+2025-12-31,NIFTY100 Quality 30,5860.05
+2025-12-31,NIFTY Alpha Low-Volatility 30,27076.95
+2025-12-31,Nifty500 Flexicap Quality 30,10614.35
+2025-12-31,Nifty Total Market Momentum Quality 50,41578.65
+2025-12-31,Nifty Smallcap 250,16684.75
+2025-12-31,Nifty Midcap 150,22276.9
+2025-12-31,Nifty100 Low Volatility 30,21130.15
+2025-12-31,NIFTY Quality Low-Volatility 30,17655.85
+2025-12-31,NIFTY Alpha Quality Low-Volatility 30,22837.3
+2025-12-31,NIFTY Alpha Quality Value Low-Volatility 30,21453.15
+2025-12-31,NIFTY200 Quality 30,21410.85
+2025-12-31,NIFTY Midcap150 Quality 50,24057.85
+2025-12-31,Nifty200 Momentum 30,31147.55
+2025-12-31,Nifty200 Alpha 30,24985.65
+2025-12-31,Nifty Midcap150 Momentum 50,61915.4
+2025-12-31,Nifty Smallcap250 Quality 50,25536.0
+2025-12-31,Nifty Smallcap250 Momentum Quality 100,43985.5
+2025-12-31,Nifty MidSmallcap400 Momentum Quality 100,47565.9
+2025-12-31,Nifty500 Momentum 50,52707.65
+2025-12-31,Nifty200 Value 30,14708.9
+2025-12-31,Nifty500 Multicap Momentum Quality 50,41157.25
+2025-12-31,Nifty500 Quality 50,18856.45
+2025-12-31,Nifty500 Low Volatility 50,23057.8
+2025-12-31,NIFTY500 Value 50,15534.2
+2025-12-31,NIFTY100 Alpha 30,18094.6
+2025-12-31,Nifty 50 Futures Index,6668.49
+2025-12-31,Nifty 50 Arbitrage,2606.65
+2025-12-31,Nifty 50 Futures TR Index,28023.62
+2026-01-30,Nifty 50,25320.65
+2026-01-30,Nifty 500,23079.5
+2026-01-30,Nifty50 Dividend Points,264.68
+2026-01-30,Nifty Dividend Opportunities 50,6406.65
+2026-01-30,Nifty Low Volatility 50,24904.9
+2026-01-30,Nifty Alpha 50,48636.85
+2026-01-30,Nifty50 Value 20,13226.65
+2026-01-30,NIFTY100 Quality 30,5806.6
+2026-01-30,Nifty 50 Futures Index,6406.71
+2026-01-30,Nifty 50 Arbitrage,2629.85
+2026-01-30,Nifty 50 Futures TR Index,27055.72
+2026-01-30,Nifty Smallcap 250,15763.45
+2026-01-30,Nifty Midcap 150,21490.9
+2026-01-30,Nifty100 Low Volatility 30,20447.25
+2026-01-30,NIFTY Quality Low-Volatility 30,17010.55
+2026-01-30,NIFTY Alpha Quality Low-Volatility 30,22140.4
+2026-01-30,NIFTY Alpha Quality Value Low-Volatility 30,20838.0
+2026-01-30,NIFTY200 Quality 30,21005.25
+2026-01-30,NIFTY Midcap150 Quality 50,23115.8
+2026-01-30,Nifty200 Momentum 30,30327.15
+2026-01-30,Nifty200 Alpha 30,24404.2
+2026-01-30,Nifty Midcap150 Momentum 50,60518.55
+2026-01-30,Nifty Smallcap250 Quality 50,24153.5
+2026-01-30,Nifty Smallcap250 Momentum Quality 100,42081.35
+2026-01-30,Nifty MidSmallcap400 Momentum Quality 100,46821.65
+2026-01-30,Nifty500 Momentum 50,50783.85
+2026-01-30,Nifty200 Value 30,15205.6
+2026-01-30,Nifty500 Multicap Momentum Quality 50,40474.2
+2026-01-30,Nifty500 Quality 50,18572.4
+2026-01-30,Nifty500 Low Volatility 50,22434.05
+2026-01-30,NIFTY500 Value 50,15969.9
+2026-01-30,NIFTY100 Alpha 30,17562.0
+2026-01-30,NIFTY Alpha Low-Volatility 30,26297.05
+2026-01-30,Nifty500 Flexicap Quality 30,10417.15
+2026-01-30,Nifty Total Market Momentum Quality 50,41170.55
+2026-02-27,Nifty 50,25178.65
+2026-02-27,Nifty 500,23166.85
+2026-02-27,Nifty50 Dividend Points,277.39
+2026-02-27,Nifty Dividend Opportunities 50,6316.4
+2026-02-27,Nifty Low Volatility 50,25153.25
+2026-02-27,Nifty Alpha 50,50663.15
+2026-02-27,Nifty50 Value 20,12890.05
+2026-02-27,NIFTY100 Quality 30,5561.5
+2026-02-27,Nifty200 Alpha 30,25477.1
+2026-02-27,Nifty Midcap150 Momentum 50,61701.4
+2026-02-27,Nifty Smallcap250 Quality 50,24132.05
+2026-02-27,Nifty Smallcap250 Momentum Quality 100,41753.2
+2026-02-27,Nifty MidSmallcap400 Momentum Quality 100,46952.05
+2026-02-27,Nifty500 Momentum 50,52358.4
+2026-02-27,Nifty500 Multicap Momentum Quality 50,40472.9
+2026-02-27,Nifty500 Quality 50,18236.6
+2026-02-27,Nifty500 Low Volatility 50,22861.45
+2026-02-27,NIFTY500 Value 50,16854.05
+2026-02-27,NIFTY100 Alpha 30,18155.3
+2026-02-27,NIFTY Alpha Low-Volatility 30,27197.2
+2026-02-27,Nifty 50 Futures TR Index,26926.75
+2026-02-27,Nifty 50 Futures Index,6347.0
+2026-02-27,Nifty 50 Arbitrage,2641.72
+2026-02-27,Nifty Smallcap 250,15881.05
+2026-02-27,Nifty Midcap 150,21847.35
+2026-02-27,Nifty200 Value 30,16116.65
+2026-02-27,Nifty Total Market Momentum Quality 50,42139.1
+2026-02-27,Nifty500 Flexicap Quality 30,9807.4
+2026-02-27,Nifty100 Low Volatility 30,20495.0
+2026-02-27,NIFTY Quality Low-Volatility 30,16860.9
+2026-02-27,NIFTY Alpha Quality Low-Volatility 30,22744.2
+2026-02-27,NIFTY Alpha Quality Value Low-Volatility 30,20686.7
+2026-02-27,NIFTY200 Quality 30,20146.8
+2026-02-27,NIFTY Midcap150 Quality 50,23421.2
+2026-02-27,Nifty200 Momentum 30,31360.95
+2026-03-30,Nifty 50,22331.4
+2026-03-30,Nifty 500,20528.05
+2026-03-30,Nifty50 Dividend Points,279.19
+2026-03-30,Nifty Dividend Opportunities 50,5644.3
+2026-03-30,Nifty Low Volatility 50,22582.0
+2026-03-30,Nifty Alpha 50,44487.95
+2026-03-30,Nifty50 Value 20,11586.0
+2026-03-30,NIFTY100 Quality 30,5033.1
+2026-03-30,Nifty200 Momentum 30,27071.65
+2026-03-30,Nifty200 Alpha 30,22065.75
+2026-03-30,Nifty Midcap150 Momentum 50,54460.9
+2026-03-30,Nifty Smallcap250 Quality 50,21675.8
+2026-03-30,Nifty Smallcap250 Momentum Quality 100,37605.15
+2026-03-30,Nifty MidSmallcap400 Momentum Quality 100,42723.25
+2026-03-30,Nifty500 Momentum 50,45987.05
+2026-03-30,Nifty200 Value 30,14041.3
+2026-03-30,Nifty500 Multicap Momentum Quality 50,36407.1
+2026-03-30,Nifty500 Quality 50,16709.15
+2026-03-30,Nifty500 Low Volatility 50,20579.9
+2026-03-30,NIFTY500 Value 50,14937.7
+2026-03-30,NIFTY100 Alpha 30,15765.85
+2026-03-30,NIFTY Alpha Low-Volatility 30,23961.3
+2026-03-30,Nifty500 Flexicap Quality 30,8924.15
+2026-03-30,Nifty 50 Futures Index,5589.46
+2026-03-30,Nifty 50 Arbitrage,2657.26
+2026-03-30,Nifty 50 Futures TR Index,23849.59
+2026-03-30,Nifty Smallcap 250,14288.45
+2026-03-30,Nifty Midcap 150,19430.9
+2026-03-30,Nifty Total Market Momentum Quality 50,37787.95
+2026-03-30,Nifty100 Low Volatility 30,18308.4
+2026-03-30,NIFTY Quality Low-Volatility 30,15088.65
+2026-03-30,NIFTY Alpha Quality Low-Volatility 30,20283.75
+2026-03-30,NIFTY Alpha Quality Value Low-Volatility 30,18543.9
+2026-03-30,NIFTY200 Quality 30,18207.0
+2026-03-30,NIFTY Midcap150 Quality 50,20728.25
+2026-04-30,Nifty 50,23997.55
+2026-04-30,Nifty 500,22683.55
+2026-04-30,Nifty50 Dividend Points,5.53
+2026-04-30,Nifty Dividend Opportunities 50,6056.4
+2026-04-30,Nifty Low Volatility 50,24173.95
+2026-04-30,Nifty Alpha 50,50876.15
+2026-04-30,Nifty50 Value 20,12260.75
+2026-04-30,NIFTY100 Quality 30,5556.55
+2026-04-30,Nifty Smallcap 250,16731.2
+2026-04-30,Nifty Midcap 150,22000.05
+2026-04-30,Nifty Total Market Momentum Quality 50,42896.45
+2026-04-30,Nifty100 Low Volatility 30,19652.3
+2026-04-30,NIFTY Quality Low-Volatility 30,16310.4
+2026-04-30,NIFTY Alpha Quality Low-Volatility 30,22193.35
+2026-04-30,NIFTY Alpha Quality Value Low-Volatility 30,20025.55
+2026-04-30,NIFTY200 Quality 30,20153.9
+2026-04-30,NIFTY Midcap150 Quality 50,23260.05
+2026-04-30,Nifty200 Momentum 30,30157.9
+2026-04-30,Nifty200 Alpha 30,25013.2
+2026-04-30,Nifty Midcap150 Momentum 50,61128.35
+2026-04-30,Nifty Smallcap250 Quality 50,24721.1
+2026-04-30,Nifty Smallcap250 Momentum Quality 100,44045.4
+2026-04-30,Nifty MidSmallcap400 Momentum Quality 100,49320.8
+2026-04-30,Nifty500 Momentum 50,51758.85
+2026-04-30,Nifty200 Value 30,15509.35
+2026-04-30,Nifty500 Multicap Momentum Quality 50,41572.0
+2026-04-30,Nifty500 Quality 50,19406.7
+2026-04-30,Nifty500 Low Volatility 50,22153.7
+2026-04-30,NIFTY500 Value 50,16554.2
+2026-04-30,NIFTY100 Alpha 30,17642.1
+2026-04-30,NIFTY Alpha Low-Volatility 30,25710.15
+2026-04-30,Nifty500 Flexicap Quality 30,9681.65
+2026-04-30,Nifty 50 Futures Index,5982.0
+2026-04-30,Nifty 50 Arbitrage,2667.09
+2026-04-30,Nifty 50 Futures TR Index,25654.6
+2026-05-29,Nifty 50,23547.75
+2026-05-29,Nifty 500,22657.0
+2026-05-29,Nifty50 Dividend Points,42.9
+2026-05-29,Nifty Dividend Opportunities 50,5880.9
+2026-05-29,Nifty Low Volatility 50,24083.4
+2026-05-29,Nifty Alpha 50,52795.35
+2026-05-29,Nifty50 Value 20,11979.05
+2026-05-29,NIFTY100 Quality 30,5522.95
+2026-05-29,Nifty 50 Futures Index,5877.77
+2026-05-29,Nifty 50 Arbitrage,2670.78
+2026-05-29,Nifty 50 Futures TR Index,25326.03
+2026-05-29,Nifty Smallcap 250,16992.1
+2026-05-29,Nifty Midcap 150,22571.4
+2026-05-29,Nifty Total Market Momentum Quality 50,44617.85
+2026-05-29,Nifty100 Low Volatility 30,19513.45
+2026-05-29,NIFTY Quality Low-Volatility 30,16093.2
+2026-05-29,NIFTY Alpha Quality Low-Volatility 30,22281.4
+2026-05-29,NIFTY Alpha Quality Value Low-Volatility 30,19802.65
+2026-05-29,NIFTY200 Quality 30,20112.0
+2026-05-29,NIFTY Midcap150 Quality 50,23786.45
+2026-05-29,Nifty200 Momentum 30,30460.8
+2026-05-29,Nifty200 Alpha 30,26014.95
+2026-05-29,Nifty Midcap150 Momentum 50,63420.95
+2026-05-29,Nifty Smallcap250 Quality 50,24825.65
+2026-05-29,Nifty Smallcap250 Momentum Quality 100,44962.15
+2026-05-29,Nifty MidSmallcap400 Momentum Quality 100,50771.7
+2026-05-29,Nifty500 Momentum 50,53062.8
+2026-05-29,Nifty200 Value 30,15471.95
+2026-05-29,Nifty500 Multicap Momentum Quality 50,42472.0
+2026-05-29,Nifty500 Quality 50,19788.05
+2026-05-29,Nifty500 Low Volatility 50,21862.95
+2026-05-29,NIFTY500 Value 50,16576.7
+2026-05-29,NIFTY100 Alpha 30,18015.5
+2026-05-29,NIFTY Alpha Low-Volatility 30,25679.05
+2026-05-29,Nifty500 Flexicap Quality 30,9728.8
+2026-06-30,Nifty 50,23865.75
+2026-06-30,Nifty 500,22995.65
+2026-06-30,Nifty50 Dividend Points,117.69
+2026-06-30,Nifty Dividend Opportunities 50,5701.1
+2026-06-30,Nifty Low Volatility 50,24151.5
+2026-06-30,Nifty Alpha 50,53700.3
+2026-06-30,Nifty50 Value 20,11855.95
+2026-06-30,NIFTY100 Quality 30,5388.05
+2026-06-30,Nifty500 Multicap Momentum Quality 50,41474.55
+2026-06-30,Nifty100 Low Volatility 30,19683.1
+2026-06-30,NIFTY Quality Low-Volatility 30,16152.4
+2026-06-30,NIFTY Alpha Quality Low-Volatility 30,22530.7
+2026-06-30,NIFTY Alpha Quality Value Low-Volatility 30,19921.05
+2026-06-30,NIFTY200 Quality 30,19561.4
+2026-06-30,NIFTY Midcap150 Quality 50,23890.0
+2026-06-30,Nifty200 Momentum 30,30912.9
+2026-06-30,Nifty200 Alpha 30,26253.8
+2026-06-30,Nifty Midcap150 Momentum 50,63228.6
+2026-06-30,Nifty Smallcap250 Quality 50,24777.65
+2026-06-30,Nifty Smallcap250 Momentum Quality 100,46410.35
+2026-06-30,Nifty MidSmallcap400 Momentum Quality 100,50605.4
+2026-06-30,Nifty500 Momentum 50,53937.65
+2026-06-30,Nifty200 Value 30,15117.25
+2026-06-30,Nifty500 Quality 50,19393.75
+2026-06-30,Nifty500 Low Volatility 50,21716.75
+2026-06-30,NIFTY500 Value 50,16116.95
+2026-06-30,NIFTY100 Alpha 30,17925.1
+2026-06-30,NIFTY Alpha Low-Volatility 30,26293.1
+2026-06-30,Nifty500 Flexicap Quality 30,9521.35
+2026-06-30,Nifty Total Market Momentum Quality 50,43805.15
+2026-06-30,Nifty 50 Futures Index,5917.85
+2026-06-30,Nifty 50 Arbitrage,2695.37
+2026-06-30,Nifty 50 Futures TR Index,25636.39
+2026-06-30,Nifty Smallcap 250,17720.3
+2026-06-30,Nifty Midcap 150,22774.25
+2026-07-31,Nifty 50,24383.6
+2026-07-31,Nifty 500,23460.7
+2026-07-31,Nifty50 Dividend Points,163.64
+2026-07-31,Nifty Dividend Opportunities 50,5939.1
+2026-07-31,Nifty Low Volatility 50,25081.25
+2026-07-31,Nifty Alpha 50,54236.25
+2026-07-31,Nifty50 Value 20,11980.35
+2026-07-31,NIFTY100 Quality 30,5674.2
+2026-07-31,Nifty 50 Arbitrage,2716.75
+2026-07-31,Nifty 50 Futures TR Index,26149.48
+2026-07-31,Nifty 50 Futures Index,6005.31
+2026-07-31,Nifty Smallcap 250,17919.9
+2026-07-31,Nifty Midcap 150,23138.45
+2026-07-31,Nifty500 Multicap Momentum Quality 50,40728.75
+2026-07-31,Nifty100 Low Volatility 30,20570.85
+2026-07-31,NIFTY Quality Low-Volatility 30,16963.85
+2026-07-31,NIFTY Alpha Quality Low-Volatility 30,23277.35
+2026-07-31,NIFTY Alpha Quality Value Low-Volatility 30,20544.15
+2026-07-31,NIFTY200 Quality 30,20613.65
+2026-07-31,NIFTY Midcap150 Quality 50,24475.65
+2026-07-31,Nifty200 Momentum 30,30600.95
+2026-07-31,Nifty200 Alpha 30,26220.65
+2026-07-31,Nifty Midcap150 Momentum 50,62913.45
+2026-07-31,Nifty Smallcap250 Quality 50,25373.2
+2026-07-31,Nifty Smallcap250 Momentum Quality 100,46941.5
+2026-07-31,Nifty MidSmallcap400 Momentum Quality 100,50904.5
+2026-07-31,Nifty500 Momentum 50,53337.25
+2026-07-31,Nifty200 Value 30,15131.2
+2026-07-31,Nifty500 Quality 50,19758.85
+2026-07-31,Nifty500 Low Volatility 50,22764.9
+2026-07-31,NIFTY500 Value 50,16147.85
+2026-07-31,NIFTY100 Alpha 30,18103.2
+2026-07-31,NIFTY Alpha Low-Volatility 30,27460.6
+2026-07-31,Nifty500 Flexicap Quality 30,10141.5
+2026-07-31,Nifty Total Market Momentum Quality 50,43344.85
+2026-08-31,Nifty 50,24080.4
+2026-08-31,Nifty 500,23450.35
+2026-08-31,Nifty50 Dividend Points,189.56
+2026-08-31,Nifty Dividend Opportunities 50,5862.35
+2026-08-31,Nifty Low Volatility 50,24651.4
+2026-08-31,Nifty Alpha 50,57539.1
+2026-08-31,Nifty50 Value 20,11838.1
+2026-08-31,NIFTY100 Quality 30,5719.8
+2026-08-31,Nifty Smallcap 250,18372.1
+2026-08-31,Nifty Midcap 150,23536.8
+2026-08-31,Nifty100 Low Volatility 30,20222.1
+2026-08-31,NIFTY Quality Low-Volatility 30,16734.05
+2026-08-31,NIFTY Alpha Quality Low-Volatility 30,23114.45
+2026-08-31,NIFTY Alpha Quality Value Low-Volatility 30,20212.2
+2026-08-31,NIFTY200 Quality 30,20579.35
+2026-08-31,NIFTY Midcap150 Quality 50,24679.95
+2026-08-31,Nifty200 Momentum 30,31351.75
+2026-08-31,Nifty200 Alpha 30,27179.5
+2026-08-31,Nifty Midcap150 Momentum 50,65309.35
+2026-08-31,Nifty Smallcap250 Quality 50,25463.25
+2026-08-31,Nifty Smallcap250 Momentum Quality 100,48904.15
+2026-08-31,Nifty MidSmallcap400 Momentum Quality 100,52543.45
+2026-08-31,Nifty500 Momentum 50,55985.8
+2026-08-31,Nifty200 Value 30,14816.5
+2026-08-31,Nifty500 Multicap Momentum Quality 50,42341.05
+2026-08-31,Nifty500 Quality 50,19867.7
+2026-08-31,Nifty500 Low Volatility 50,22334.05
+2026-08-31,NIFTY500 Value 50,16005.15
+2026-08-31,NIFTY100 Alpha 30,18152.0
+2026-08-31,NIFTY Alpha Low-Volatility 30,27182.55
+2026-08-31,Nifty500 Flexicap Quality 30,10130.65
+2026-08-31,Nifty Total Market Momentum Quality 50,45298.4
+2026-08-31,Nifty 50 Futures TR Index,25940.71
+2026-08-31,Nifty 50 Futures Index,5926.74
+2026-08-31,Nifty 50 Arbitrage,2725.15
+2026-09-30,Nifty 50,22620.45
+2026-09-30,Nifty 500,22072.1
+2026-09-30,Nifty50 Dividend Points,196.79
+2026-09-30,Nifty Dividend Opportunities 50,5472.6
+2026-09-30,Nifty Low Volatility 50,23088.8
+2026-09-30,Nifty Alpha 50,54079.15
+2026-09-30,Nifty50 Value 20,11145.3
+2026-09-30,NIFTY100 Quality 30,5320.35
+2026-09-30,Nifty100 Low Volatility 30,18785.65
+2026-09-30,NIFTY Quality Low-Volatility 30,15669.6
+2026-09-30,NIFTY Alpha Quality Low-Volatility 30,21553.95
+2026-09-30,NIFTY Alpha Quality Value Low-Volatility 30,18997.3
+2026-09-30,NIFTY200 Quality 30,18943.05
+2026-09-30,NIFTY Midcap150 Quality 50,22766.1
+2026-09-30,Nifty200 Momentum 30,29518.95
+2026-09-30,Nifty200 Alpha 30,25394.3
+2026-09-30,Nifty Midcap150 Momentum 50,60773.1
+2026-09-30,Nifty Smallcap250 Quality 50,24511.0
+2026-09-30,Nifty Smallcap250 Momentum Quality 100,47857.8
+2026-09-30,Nifty MidSmallcap400 Momentum Quality 100,49575.55
+2026-09-30,Nifty500 Momentum 50,52894.3
+2026-09-30,Nifty200 Value 30,14120.65
+2026-09-30,Nifty500 Multicap Momentum Quality 50,39923.8
+2026-09-30,Nifty500 Quality 50,18273.55
+2026-09-30,Nifty500 Low Volatility 50,20988.25
+2026-09-30,NIFTY500 Value 50,15228.4
+2026-09-30,NIFTY100 Alpha 30,17129.4
+2026-09-30,NIFTY Alpha Low-Volatility 30,25219.5
+2026-09-30,Nifty500 Flexicap Quality 30,9352.7
+2026-09-30,Nifty Total Market Momentum Quality 50,42728.5
+2026-09-30,Nifty 50 Futures Index,5523.84
+2026-09-30,Nifty 50 Arbitrage,2747.05
+2026-09-30,Nifty 50 Futures TR Index,24295.62
+2026-09-30,Nifty Smallcap 250,17798.8
+2026-09-30,Nifty Midcap 150,21867.5
+2026-10-30,Nifty 50,23053.1
+2026-10-30,Nifty 500,21895.9
+2026-10-30,Nifty50 Dividend Points,206.19
+2026-10-30,Nifty Dividend Opportunities 50,5587.65
+2026-10-30,Nifty Low Volatility 50,23279.05
+2026-10-30,Nifty Alpha 50,52498.6
+2026-10-30,Nifty50 Value 20,11375.55
+2026-10-30,NIFTY100 Quality 30,5415.4
+2026-10-30,Nifty 50 Futures Index,5594.85
+2026-10-30,Nifty 50 Arbitrage,2762.54
+2026-10-30,Nifty 50 Futures TR Index,24730.84
+2026-10-30,Nifty Smallcap 250,16764.55
+2026-10-30,Nifty Midcap 150,21047.5
+2026-10-30,Nifty500 Quality 50,18037.25
+2026-10-30,Nifty100 Low Volatility 30,19027.05
+2026-10-30,NIFTY Quality Low-Volatility 30,15849.25
+2026-10-30,NIFTY Alpha Quality Low-Volatility 30,21336.1
+2026-10-30,NIFTY Alpha Quality Value Low-Volatility 30,18779.3
+2026-10-30,NIFTY200 Quality 30,18937.8
+2026-10-30,NIFTY Midcap150 Quality 50,22236.95
+2026-10-30,Nifty200 Momentum 30,28565.45
+2026-10-30,Nifty200 Alpha 30,24720.0
+2026-10-30,Nifty Midcap150 Momentum 50,59469.45
+2026-10-30,Nifty Smallcap250 Quality 50,23169.55
+2026-10-30,Nifty Smallcap250 Momentum Quality 100,45614.65
+2026-10-30,Nifty MidSmallcap400 Momentum Quality 100,48804.05
+2026-10-30,Nifty500 Momentum 50,51617.0
+2026-10-30,Nifty200 Value 30,13765.85
+2026-10-30,Nifty500 Multicap Momentum Quality 50,38281.4
+2026-10-30,Nifty500 Low Volatility 50,21293.6
+2026-10-30,NIFTY500 Value 50,14651.4
+2026-10-30,NIFTY100 Alpha 30,16508.85
+2026-10-30,NIFTY Alpha Low-Volatility 30,24957.7
+2026-10-30,Nifty500 Flexicap Quality 30,9441.85
+2026-10-30,Nifty Total Market Momentum Quality 50,41232.85
+2026-10-30,Nifty High Dividend Yield 15,21705.16
+2026-11-30,Nifty 50,26150.55
+2026-11-30,Nifty 500,24389.8
+2026-11-30,Nifty50 Dividend Points,216.43
+2026-11-30,Nifty Dividend Opportunities 50,6048.8
+2026-11-30,Nifty Low Volatility 50,25484.55
+2026-11-30,Nifty Alpha 50,55113.85
+2026-11-30,Nifty50 Value 20,12921.5
+2026-11-30,NIFTY100 Quality 30,5890.7
+2026-11-30,Nifty500 Quality 50,19431.8
+2026-11-30,Nifty100 Low Volatility 30,21029.5
+2026-11-30,NIFTY Quality Low-Volatility 30,17497.4
+2026-11-30,NIFTY Alpha Quality Low-Volatility 30,23326.65
+2026-11-30,NIFTY Alpha Quality Value Low-Volatility 30,20468.45
+2026-11-30,NIFTY200 Quality 30,20302.0
+2026-11-30,NIFTY Midcap150 Quality 50,23678.3
+2026-11-30,Nifty200 Momentum 30,30847.3
+2026-11-30,Nifty200 Alpha 30,27009.25
+2026-11-30,Nifty Midcap150 Momentum 50,64481.4
+2026-11-30,Nifty Smallcap250 Quality 50,24908.8
+2026-11-30,Nifty Smallcap250 Momentum Quality 100,48515.85
+2026-11-30,Nifty MidSmallcap400 Momentum Quality 100,52864.7
+2026-11-30,Nifty500 Momentum 50,55489.15
+2026-11-30,Nifty200 Value 30,15043.7
+2026-11-30,Nifty500 Multicap Momentum Quality 50,41275.7
+2026-11-30,Nifty500 Low Volatility 50,23243.8
+2026-11-30,NIFTY500 Value 50,15796.75
+2026-11-30,NIFTY100 Alpha 30,18010.0
+2026-11-30,NIFTY Alpha Low-Volatility 30,27394.85
+2026-11-30,Nifty500 Flexicap Quality 30,10309.1
+2026-11-30,Nifty Total Market Momentum Quality 50,44728.3
+2026-11-30,Nifty High Dividend Yield 15,22784.87
+2026-11-30,Nifty 50 Futures Index,6290.56
+2026-11-30,Nifty 50 Arbitrage,2783.36
+2026-11-30,Nifty 50 Futures TR Index,27955.95
+2026-11-30,Nifty Smallcap 250,17943.45
+2026-11-30,Nifty Midcap 150,23037.7
