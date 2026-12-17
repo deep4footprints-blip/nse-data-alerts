@@ -1,0 +1,24 @@
+name: research-macro
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas requests
+      - run: python research/fetch_macro.py
+      - name: Commit
+        run: |
+          git config user.name "nse-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add research/macro_daily.csv
+          git diff --staged --quiet || git commit -m "research: macro histories"
+          git pull --rebase
+          git push
