@@ -14,7 +14,7 @@ jobs:
           python-version: "3.12"
       - run: pip install yfinance pandas requests
       - run: pip install lxml html5lib beautifulsoup4
-      - run: python research/fetch_ipo.py
+      - run: python scripts/fetch_ipos.py
       - name: Commit
         run: |
           git config user.name "nse-data-bot"
