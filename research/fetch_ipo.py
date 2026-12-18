@@ -1,30 +1,33 @@
 #!/usr/bin/env python3
-"""Mainboard IPO history for research: subscription and listing-day details (chittorgarh.com) and grey-market premium vs
-listing (investorgain.com), one page per year. Writes research/ipo_chittorgarh.csv and research/ipo_gmp.csv with the
-tables as published, plus the column names to the log."""
-import io, time, requests, pandas as pd
-H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
-def tables(url):
-    for a in range(3):
-        try:
-            r = requests.get(url, headers=H, timeout=40)
-            if r.status_code != 200: print("HTTP", r.status_code, url, flush=True); time.sleep(3); continue
-            try: return pd.read_html(io.StringIO(r.text))
-            except ValueError: print("no tables", url, len(r.text), flush=True); return []
-        except Exception as e: print("err", url, str(e)[:100], flush=True); time.sleep(3 + 3 * a)
-    return []
-out = []
+"""Mainboard IPO subscription and listing-day history (chittorgarh report 98), every year 2010-2026, via the JSON the
+report page itself loads. Writes research/ipo_chittorgarh.json (list of rows as published)."""
+import json, re, time, requests
+H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/json, text/plain, */*", "Origin": "https://www.chittorgarh.com", "Referer": "https://www.chittorgarh.com/"}
+BASES = ["https://webnodejs.chittorgarh.com/", "https://alphanodejs.chittorgarh.com/", "https://www.chittorgarh.com/"]
+def param(blob, k):
+    m = re.search(r'\\"' + k + r'\\":\\?"?([^,\\"}]*)', blob); return m.group(1) if m else None
+rows = []; base_ok = None
 for y in range(2010, 2027):
-    for url in (f"https://www.chittorgarh.com/report/ipo_report_listing_day_gain/98/mainboard/?year={y}", f"https://www.chittorgarh.com/report/ipo-subscription-listing-details/98/mainboard/all/?year={y}"):
-        ts = tables(url); big = [t for t in ts if len(t) >= 3]
-        if big:
-            t = max(big, key=len); t["year"] = y; t["src"] = url; out.append(t); print(y, "chittorgarh", len(t), list(t.columns)[:14], flush=True); break
+    page = requests.get(f"https://www.chittorgarh.com/report/ipo-subscription-listing-details/98/mainboard/all/?year={y}", headers=H, timeout=40).text
+    blob = "".join(re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', page, re.S))
+    p = {k: param(blob, k) for k in ["currentMonth", "currentYear", "financialYear", "currentSort", "version", "currentPage"]}
+    if y == 2010: print("params seen", p, flush=True)
+    month, fy, ver = p["currentMonth"] or "0", p["financialYear"] or "0", p["version"] or ""
+    got = False
+    for base in ([base_ok] if base_ok else BASES):
+        for pg in range(1, 6):
+            url = f"{base}cloud/report/data-read/98/{pg}/{month}/{y}/{fy}/0/mainboard/all?search=&v={ver}"
+            try: r = requests.get(url, headers=H, timeout=40); j = r.json()
+            except Exception as e: print("fail", url, str(e)[:80], flush=True); break
+            data = j.get("reportTableData") or []
+            if pg == 1: print(y, base, "status", r.status_code, "msg", j.get("msg"), "rows", len(data), flush=True)
+            if not data: break
+            for d in data: d["_year"] = y
+            rows += data; got = True; base_ok = base
+            if len(data) < 50: break
+            time.sleep(1)
+        if got: break
+    if y == 2010 and rows: print("columns", list(rows[0].keys()), flush=True)
     time.sleep(1.5)
-if out: pd.concat(out, ignore_index=True).to_csv("research/ipo_chittorgarh.csv", index=False)
-g = []
-for y in range(2017, 2027):
-    ts = tables(f"https://www.investorgain.com/report/ipo-gmp-performance-tracker/377/all/?year={y}"); big = [t for t in ts if len(t) >= 3]
-    if big: t = max(big, key=len); t["year"] = y; g.append(t); print(y, "gmp", len(t), list(t.columns)[:14], flush=True)
-    time.sleep(1.5)
-if g: pd.concat(g, ignore_index=True).to_csv("research/ipo_gmp.csv", index=False)
-print("done", sum(len(t) for t in out), sum(len(t) for t in g), flush=True)
+json.dump(rows, open("research/ipo_chittorgarh.json", "w"))
+print("total rows", len(rows), flush=True)
