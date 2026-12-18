@@ -6,28 +6,20 @@ H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 BASES = ["https://webnodejs.chittorgarh.com/", "https://alphanodejs.chittorgarh.com/", "https://www.chittorgarh.com/"]
 def param(blob, k):
     m = re.search(r'\\"' + k + r'\\":\\?"?([^,\\"}]*)', blob); return m.group(1) if m else None
-rows = []; base_ok = None
+rows = []; seen = set(); base = "https://webnodejs.chittorgarh.com/"
+page = requests.get("https://www.chittorgarh.com/report/ipo-subscription-listing-details/98/mainboard/all/?year=2024", headers=H, timeout=40).text
+blob = "".join(re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', page, re.S)); fy, ver = param(blob, "financialYear") or "0", param(blob, "version") or ""
 for y in range(2010, 2027):
-    page = requests.get(f"https://www.chittorgarh.com/report/ipo-subscription-listing-details/98/mainboard/all/?year={y}", headers=H, timeout=40).text
-    blob = "".join(re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', page, re.S))
-    p = {k: param(blob, k) for k in ["currentMonth", "currentYear", "financialYear", "currentSort", "version", "currentPage"]}
-    if y == 2010: print("params seen", p, flush=True)
-    month, fy, ver = "0", "0", p["version"] or ""
-    got = False
-    for base in ([base_ok] if base_ok else BASES):
-        for pg in range(1, 6):
-            url = f"{base}cloud/report/data-read/98/{pg}/{month}/{y}/{fy}/0/mainboard/all?search=&v={ver}"
-            try: r = requests.get(url, headers=H, timeout=40); j = r.json()
-            except Exception as e: print("fail", url, str(e)[:80], flush=True); break
-            data = j.get("reportTableData") or []
-            if pg == 1: print(y, base, "status", r.status_code, "msg", j.get("msg"), "rows", len(data), flush=True)
-            if not data: break
-            for d in data: d["_year"] = y
-            rows += data; got = True; base_ok = base
-            if len(data) < 50: break
-            time.sleep(1)
-        if got: break
-    if y == 2010 and rows: print("columns", list(rows[0].keys()), flush=True)
-    time.sleep(1.5)
+    n0 = len(rows)
+    for m in range(1, 13):
+        url = f"{base}cloud/report/data-read/98/1/{m}/{y}/{fy}/0/mainboard/all?search=&v={ver}"
+        try: j = requests.get(url, headers=H, timeout=40).json()
+        except Exception as e: print("fail", y, m, str(e)[:80], flush=True); continue
+        for d in j.get("reportTableData") or []:
+            k = d.get("~id") or (d.get("Company"), d.get("Listing Date"))
+            if k in seen: continue
+            seen.add(k); d["_year"] = y; rows.append(d)
+        time.sleep(0.6)
+    print(y, "rows", len(rows) - n0, flush=True)
 json.dump(rows, open("research/ipo_chittorgarh.json", "w"))
 print("total rows", len(rows), flush=True)
