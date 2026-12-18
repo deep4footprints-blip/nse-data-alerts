@@ -12,7 +12,7 @@ for y in range(2010, 2027):
     blob = "".join(re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', page, re.S))
     p = {k: param(blob, k) for k in ["currentMonth", "currentYear", "financialYear", "currentSort", "version", "currentPage"]}
     if y == 2010: print("params seen", p, flush=True)
-    month, fy, ver = p["currentMonth"] or "0", p["financialYear"] or "0", p["version"] or ""
+    month, fy, ver = "0", "0", p["version"] or ""
     got = False
     for base in ([base_ok] if base_ok else BASES):
         for pg in range(1, 6):
