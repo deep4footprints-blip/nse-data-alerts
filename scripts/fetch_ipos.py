@@ -88,7 +88,7 @@ def main():
         if (x.get("series") or "").upper() != "EQ":
             continue
         sym = (x.get("symbol") or "").strip()
-        band = [float(v) for v in re.findall(r"[\d.]+", (x.get("issuePrice") or "").replace(",", ""))]
+        band = [float(v) for v in re.findall(r"\d+(?:\.\d+)?", (x.get("issuePrice") or "").replace(",", ""))]
         o = {"sym": sym, "name": (x.get("companyName") or sym).strip(), "start": iso(x.get("issueStartDate")),
              "end": iso(x.get("issueEndDate")), "lo": band[0] if band else None, "hi": band[-1] if band else None,
              "shares": num(x.get("issueSize")), "type": x.get("issueType"), "sub": num(x.get("noOfTotalMeantcons")) or num(x.get("noOfTime"))}
