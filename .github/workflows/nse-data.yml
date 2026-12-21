@@ -21,7 +21,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
 
@@ -38,6 +38,14 @@ jobs:
       - name: QC
         if: always()
         run: python scripts/qc.py
+
+      - name: Fetch NSE index closes (ind_close_all)
+        if: always()
+        run: python scripts/fetch_indices.py --days 560 --max-minutes 25
+
+      - name: Build closes.json.gz and idx.json (2 years, for the app's history check)
+        if: always()
+        run: python scripts/build_closes.py
 
       - name: Build eod.json (NSE close and previous close, last sessions)
         if: always()
