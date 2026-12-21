@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T15:24+05:30",
+ "built": "2026-12-22T01:07+05:30",
  "ipos": [
   {
    "sym": "SILLVERTON",
@@ -125,15 +125,57 @@
    "hi": 539.0,
    "shares": 15039062.0,
    "type": "Offer for Sale + Fresh Issue",
-   "sub": 13.445280297401526,
-   "qib": 0.21258798545454546,
-   "nii": 38.37326540592604,
-   "bnii": 35.80496853993459,
-   "snii": 43.509863919614084,
-   "rii": 10.323397296985677,
-   "upd": "21-Dec-2026 15:21:00",
+   "sub": 15.045850000485403,
+   "qib": 0.21703051636363635,
+   "nii": 43.438932358898995,
+   "bnii": 40.792829953668665,
+   "snii": 48.73114209592466,
+   "rii": 11.350998087513702,
+   "upd": "21-Dec-2026 17:00:00",
    "lot": 27,
    "sizeCr": 810.6
+  },
+  {
+   "sym": "KBUILD",
+   "name": "Krishna Buildspace Limited",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "lo": 129.0,
+   "hi": 136.0,
+   "shares": 6930000.0,
+   "type": "Offer for Sale + Fresh Issue",
+   "sub": 0.0,
+   "upd": "null",
+   "lot": 110,
+   "sizeCr": 94.2
+  },
+  {
+   "sym": "SDE",
+   "name": "Sagar Defence Engineering Limited",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "lo": 93.0,
+   "hi": 98.0,
+   "shares": 204458873.0,
+   "type": "Offer for Sale + Fresh Issue",
+   "sub": 0.0,
+   "upd": "null",
+   "lot": 153,
+   "sizeCr": 2003.7
+  },
+  {
+   "sym": "SUPREET",
+   "name": "Supreet Chemicals Limited",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "lo": 134.0,
+   "hi": 142.0,
+   "shares": 20895523.0,
+   "type": "Fresh Issue",
+   "sub": 0.0,
+   "upd": "null",
+   "lot": 105,
+   "sizeCr": 296.7
   }
  ]
 }
