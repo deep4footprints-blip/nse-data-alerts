@@ -3,6 +3,8 @@ name: nse-data
 on:
   schedule:
     - cron: "30 14 * * 1-5"   # 20:00 IST, after bhavcopy is published
+    - cron: "45 16 * * 1-5"   # 22:15 IST retry (scheduled runs are often late or skipped; the fetch is idempotent)
+    - cron: "15 19 * * 1-5"   # 00:45 IST retry
   workflow_dispatch:
     inputs:
       backfill_years:
@@ -36,6 +38,10 @@ jobs:
       - name: QC
         if: always()
         run: python scripts/qc.py
+
+      - name: Build eod.json (NSE close and previous close, last sessions)
+        if: always()
+        run: python scripts/build_eod.py
 
       - name: Build app bundles (delisted stocks, price audit reference)
         if: always()
