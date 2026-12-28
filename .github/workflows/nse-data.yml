@@ -5,6 +5,10 @@ on:
     - cron: "30 14 * * 1-5"   # 20:00 IST, after bhavcopy is published
     - cron: "45 16 * * 1-5"   # 22:15 IST retry (scheduled runs are often late or skipped; the fetch is idempotent)
     - cron: "15 19 * * 1-5"   # 00:45 IST retry
+    - cron: "23 13 * * 1-5"   # more chances: GitHub started none of the three on time on 28 Dec 2026
+    - cron: "41 17 * * 1-5"
+    - cron: "11 22 * * 1-5"
+    - cron: "37 1 * * 2-6"    # 07:07 IST next morning
   push:                     # a change to this file runs the job at once (used to catch up when GitHub skips its schedule)
     branches: [main]
     paths: [.github/workflows/nse-data.yml]
