@@ -1,0 +1,39 @@
+name: announcements
+
+on:
+  schedule:
+    - cron: "7,37 2-18 * * 1-5"   # every 30 min, 07:37-00:07 IST
+    - cron: "7 4,8,12,16 * * 0,6" # weekends: four times a day
+  push:
+    branches: [main]
+    paths: [scripts/fetch_announcements.py, .github/workflows/announcements.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: announcements
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Last published file
+        run: gh release download news -p ann.json.gz -D prev || echo "none yet"
+      - name: Fetch NSE company filings
+        run: python scripts/fetch_announcements.py prev/ann.json.gz
+      - name: Publish as a release asset
+        run: |
+          gh release view news >/dev/null 2>&1 || gh release create news --latest=false --title "Company filings feed" --notes "NSE corporate announcements of the last 21 days, rebuilt every half hour for the Dhruva app."
+          gh release upload news out/ann.json.gz --clobber
