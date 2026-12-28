@@ -35,5 +35,5 @@ jobs:
         run: python scripts/fetch_announcements.py prev/ann.json.gz
       - name: Publish as a release asset
         run: |
-          gh release view news >/dev/null 2>&1 || gh release create news --latest=false --title "Company filings feed" --notes "NSE corporate announcements of the last 21 days, rebuilt every half hour for the Dhruva app."
+          gh release view news >/dev/null 2>&1 || gh release create news --latest=false --title "Company filings feed" --notes "NSE corporate announcements of the last 30 days, rebuilt every half hour for the Dhruva app."
           gh release upload news out/ann.json.gz --clobber

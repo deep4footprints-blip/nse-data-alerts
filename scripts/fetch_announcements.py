@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Company filings (NSE corporate announcements, equities) of the last 21 days, for the Dhruva app's Stock news screen.
+"""Company filings (NSE corporate announcements, equities) of the last 30 days, for the Dhruva app's Stock news screen.
 
 Writes out/ann.json.gz, published as an asset of the "news" release (not committed: it changes every half hour and would
-bloat the repo). Each run starts from the last published file, re-reads the last 3 days and drops what is older than 21 days.
+bloat the repo). Each run starts from the last published file, re-reads the last 3 days and drops what is older than 30 days.
 Pure housekeeping (trading-window notices, newspaper copies, share-certificate losses ...) is left out.
 
-Shape: {"built": iso, "from": iso-date, "n": {SYM: company name}, "a": {SYM: [[iso time, subject, text, file], ...newest first]}}
+Shape: {"v", "built": iso, "from": iso-date, "n": {SYM: company name}, "a": {SYM: [[iso time, subject, text, file], ...newest first]}}
 """
 import datetime as dt
 import gzip
@@ -19,8 +19,9 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "out" / "ann.json.gz"
-KEEP = 21
-FILES = "https://nsearchives.nseindia.com/corporate/"
+KEEP = 30
+VER = 2  # raise it to make the next run re-read everything
+FILES = re.compile(r"^https://nsearchives\.nseindia\.(?:com|in)/corporate/")
 HEADERS = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"),
@@ -57,7 +58,7 @@ def row(r):
     if ROUTINE.search(text[:160]) and re.match(r"(general )?updates?$|other|shareholder", subj, re.I):
         return None
     f = (r.get("attchmntFile") or "").strip()
-    f = f[len(FILES):] if f.startswith(FILES) else (f if f.startswith("https://") else "")
+    f = FILES.sub("", f) if FILES.match(f) else (f if f.startswith("https://") else "")
     return sym, clip(r.get("sm_name"), 90), [t, subj, text, f]
 
 
@@ -104,6 +105,8 @@ def main():
             print("old feed unreadable:", e)
     # a gap (the job did not run for a while) is re-read from the last build
     start = today - dt.timedelta(days=KEEP)
+    if old.get("v") != VER:
+        old = {}
     if old.get("a") and old.get("built"):
         start = max(start, min(today, dt.date.fromisoformat(old["built"][:10])) - dt.timedelta(days=2))
     s = requests.Session()
@@ -126,7 +129,7 @@ def main():
     feed = merge(old, rows, today)
     if not feed["a"]:
         raise SystemExit("no filings read: keeping the last published file")
-    feed = {"built": now.strftime("%Y-%m-%dT%H:%M+05:30"), **feed}
+    feed = {"v": VER, "built": now.strftime("%Y-%m-%dT%H:%M+05:30"), **feed}
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_bytes(gzip.compress(json.dumps(feed, ensure_ascii=False, separators=(",", ":")).encode(), 9))
     print(len(feed["a"]), "companies,", sum(map(len, feed["a"].values())), "filings,", OUT.stat().st_size // 1024, "KB")
