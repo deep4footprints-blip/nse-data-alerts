@@ -1,25 +1,6 @@
 {
- "built": "2026-12-29T23:41+05:30",
+ "built": "2026-12-30T01:24+05:30",
  "ipos": [
-  {
-   "sym": "ANJALILAB",
-   "name": "Anjali Labtech Limited",
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "lo": 512.0,
-   "hi": 539.0,
-   "shares": 15039062.0,
-   "type": "Offer for Sale + Fresh Issue",
-   "sub": 103.27287047556557,
-   "qib": 226.58234112,
-   "nii": 121.03167635639672,
-   "bnii": 127.28030317840216,
-   "snii": 108.53441107857064,
-   "rii": 25.199397010265667,
-   "upd": "22-Dec-2026 19:00:00",
-   "lot": 27,
-   "sizeCr": 810.6
-  },
   {
    "sym": "KBUILD",
    "name": "Krishna Buildspace Limited",
