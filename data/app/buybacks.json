@@ -1,14 +1,6 @@
 {
- "built": "2026-12-29T21:12Z",
+ "built": "2026-12-30T09:55Z",
  "offers": [
-  {
-   "sym": "GENUSPOWER",
-   "name": "Genus Power Infrastructures Limited",
-   "isin": "INE955D01011",
-   "rec": "2026-10-30",
-   "ex": "2026-10-30",
-   "subject": "Buy Back"
-  },
   {
    "sym": "JYOTHYLAB",
    "name": "Jyothy Labs Limited",
@@ -26,17 +18,17 @@
    "subject": "Buy Back"
   },
   {
-   "sym": "JMA",
-   "name": "Jullundur Motor Agency (Delhi) Limited",
-   "isin": "INE412C01015",
+   "sym": "GLOBAL",
+   "name": "Global Education Limited",
+   "isin": "INE291W01011",
    "rec": "2026-11-18",
    "ex": "2026-11-18",
    "subject": "Buy Back"
   },
   {
-   "sym": "GLOBAL",
-   "name": "Global Education Limited",
-   "isin": "INE291W01011",
+   "sym": "JMA",
+   "name": "Jullundur Motor Agency (Delhi) Limited",
+   "isin": "INE412C01015",
    "rec": "2026-11-18",
    "ex": "2026-11-18",
    "subject": "Buy Back"
