@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T20:46Z",
+ "built": "2026-12-31T09:53Z",
  "offers": [
   {
    "sym": "JYOTHYLAB",
@@ -18,17 +18,17 @@
    "subject": "Buy Back"
   },
   {
-   "sym": "JMA",
-   "name": "Jullundur Motor Agency (Delhi) Limited",
-   "isin": "INE412C01015",
+   "sym": "GLOBAL",
+   "name": "Global Education Limited",
+   "isin": "INE291W01011",
    "rec": "2026-11-18",
    "ex": "2026-11-18",
    "subject": "Buy Back"
   },
   {
-   "sym": "GLOBAL",
-   "name": "Global Education Limited",
-   "isin": "INE291W01011",
+   "sym": "JMA",
+   "name": "Jullundur Motor Agency (Delhi) Limited",
+   "isin": "INE412C01015",
    "rec": "2026-11-18",
    "ex": "2026-11-18",
    "subject": "Buy Back"
@@ -71,6 +71,14 @@
    "isin": "INE1CDF01017",
    "rec": "2026-12-29",
    "ex": "2026-12-29",
+   "subject": "Buy Back"
+  },
+  {
+   "sym": "KAMAHOLD",
+   "name": "Kama Holdings Limited",
+   "isin": "INE411F01010",
+   "rec": "2027-01-01",
+   "ex": "2027-01-01",
    "subject": "Buy Back"
   }
  ]
