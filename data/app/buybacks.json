@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T10:16Z",
+ "built": "2027-01-01T21:20Z",
  "offers": [
   {
    "sym": "JYOTHYLAB",
@@ -18,17 +18,17 @@
    "subject": "Buy Back"
   },
   {
-   "sym": "GLOBAL",
-   "name": "Global Education Limited",
-   "isin": "INE291W01011",
+   "sym": "JMA",
+   "name": "Jullundur Motor Agency (Delhi) Limited",
+   "isin": "INE412C01015",
    "rec": "2026-11-18",
    "ex": "2026-11-18",
    "subject": "Buy Back"
   },
   {
-   "sym": "JMA",
-   "name": "Jullundur Motor Agency (Delhi) Limited",
-   "isin": "INE412C01015",
+   "sym": "GLOBAL",
+   "name": "Global Education Limited",
+   "isin": "INE291W01011",
    "rec": "2026-11-18",
    "ex": "2026-11-18",
    "subject": "Buy Back"
